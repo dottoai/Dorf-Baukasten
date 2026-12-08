@@ -26,7 +26,7 @@ baukasten/                 Technik für alle Orte
   landschaften.js            Landschaften und Gebäude fürs Panorama
   rechtliches.js             Impressum, Datenschutz, Barrierefreiheit
   qrcode.js                  QR-Code ohne fremde Dienste
-  schrift/                   Schrift „Bitter“ (SIL Open Font License)
+  schrift/                   Schrift „Crimson Text“ (SIL Open Font License)
 editor/                    Pflege-Oberfläche – ohne Code
 musterdorf/, redderse/     je Ort: ort.json + erzeugte Dateien
 sw.js                      Offline-Unterstützung

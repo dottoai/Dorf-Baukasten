@@ -16,7 +16,7 @@ const K = require("../baukasten/kalender.js");
 const ROOT = path.join(__dirname, "..");
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, "baukasten.json"), "utf8"));
 const LIVE = process.argv.includes("--live");
-const PALETTE_DEEP = { waldgruen: "#12301f", kuestenblau: "#0d2b40", weinrot: "#40111a", heideviolett: "#2a1d42" };
+const PALETTE_DEEP = { waldgruen: "#12301f", kuestenblau: "#0b1f33", weinrot: "#40111a", heideviolett: "#2a1d42" };
 
 const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -70,7 +70,7 @@ function shell(slug, O, site) {
   <link rel="icon" href="icon-192.png" type="image/png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="${esc(name)}" />
-  ${O.links && O.links.kalenderAbo ? `<link rel="alternate" type="text/calendar" title="Termine ${esc(name)}" href="termine.ics" />\n  ` : ""}<link rel="preload" href="../baukasten/schrift/bitter-latin-var.woff" as="font" type="font/woff" crossorigin />
+  ${O.links && O.links.kalenderAbo ? `<link rel="alternate" type="text/calendar" title="Termine ${esc(name)}" href="termine.ics" />\n  ` : ""}<link rel="preload" href="../baukasten/schrift/crimson-regular.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="../baukasten/dorf.css" />
 </head>
 <body>

@@ -16,9 +16,9 @@
       land: ["#133422", "#0f2b1c", "#123120", "#0e2619", "#0b1e14"], haus: "#0b1d13", tuer: "#07130c"
     },
     kuestenblau: {
-      p: "#25628d", pDark: "#174767", pDeep: "#0d2b40", pTint: "#e1edf5", pSoft: "#edf3f8", bg: "#f3f6f9", line: "#d1dde7",
-      hero: ["#2a6a96", "#1a4b6d", "#0f3049"], onHero: "#dcebf6",
-      land: ["#12384f", "#0e2e43", "#103249", "#0b283b", "#081d2c"], haus: "#08182a", tuer: "#040e19"
+      p: "#24557f", pDark: "#16395a", pDeep: "#0b1f33", pTint: "#e6edf4", pSoft: "#eff3f7", bg: "#f6f7f9", line: "#dde3ea",
+      hero: ["#1d4268", "#13304d", "#0b1f33"], onHero: "#d5e0ec",
+      land: ["#16334f", "#112b44", "#13304a", "#0d243a", "#0a1c2e"], haus: "#08172a", tuer: "#040c17"
     },
     weinrot: {
       p: "#8a2c3b", pDark: "#6b1f2c", pDeep: "#40111a", pTint: "#f5e3e6", pSoft: "#f6eef0", bg: "#faf6f6", line: "#e4d4d7",
@@ -169,8 +169,8 @@
       const L = LIB.landschaften[DESIGN.landschaft] || LIB.landschaften.hoehenzuege;
       const sw = L.sonneWest, so = L.sonneOst;
       let s = '<svg viewBox="0 0 1000 138" preserveAspectRatio="xMidYMax slice" overflow="visible" role="img" aria-label="' + esc(TEXTE.panoramaBeschreibung || "Silhouette von " + ORT.name) + '">' +
-        '<g class="sun-west"><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="64" fill="#fb923c" opacity="0.14"/><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="40" fill="#f97316" opacity="0.26"/><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="23" fill="#fdba74" opacity="0.8"/></g>' +
-        '<g class="sun-east"><circle cx="' + so[0] + '" cy="' + so[1] + '" r="72" fill="#fef08a" opacity="0.18"/><circle cx="' + so[0] + '" cy="' + so[1] + '" r="44" fill="#fbbf24" opacity="0.34"/><circle cx="' + so[0] + '" cy="' + so[1] + '" r="24" fill="#fef9c3" opacity="0.95"/></g>' +
+        '<g class="sun-west"><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="70" fill="#e8b07a" opacity="0.10"/><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="44" fill="#e39a5f" opacity="0.18"/><circle cx="' + sw[0] + '" cy="' + sw[1] + '" r="22" fill="#f1c89a" opacity="0.75"/></g>' +
+        '<g class="sun-east"><circle cx="' + so[0] + '" cy="' + so[1] + '" r="76" fill="#f3e2b4" opacity="0.14"/><circle cx="' + so[0] + '" cy="' + so[1] + '" r="46" fill="#e8cc8a" opacity="0.26"/><circle cx="' + so[0] + '" cy="' + so[1] + '" r="23" fill="#fbf2d9" opacity="0.95"/></g>' +
         L.ebenen(P.land);
       WZ.forEach(function (w) {
         const g = LIB.gebaeude[w.typ];
