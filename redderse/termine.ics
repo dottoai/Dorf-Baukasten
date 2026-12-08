@@ -25,182 +25,607 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:t-01@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270207T143000
-DTEND;TZID=Europe/Berlin:20270207T173000
-SUMMARY:Büchertausch mit Kaffee\, Kuchen und Waffeln
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Gemütlicher Sonntagnachmittag im Dorfgemeinschaftshaus: Büch
- er stöbern\, tauschen und bei Kaffee\, Kuchen und frischen Waffeln ins G
- espräch kommen.\nBücher können gern mitgebracht werden\, ist aber kein
-  Muss – einfach auf einen Kaffee vorbeikommen.\nKontakt: Carina\, Nina 
- & Tine\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.githu
- b.io/Dorf-Baukasten/redderse/
+UID:5ol29hr1lng0t1vj7ul4ektajv@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270110T090000
+DTEND;TZID=Europe/Berlin:20270110T093000
+SUMMARY:Feier
+LOCATION:
+DESCRIPTION:\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.
+ github.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Büchertausch mit Kaffee\, Kuchen und Waffeln
+DESCRIPTION:Erinnerung: Feier
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-02@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270208T193000
-DTEND;TZID=Europe/Berlin:20270208T213000
-SUMMARY:Öffentliche Ortsratssitzung
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Öffentliche Sitzung des Ortsrates Redderse mit aktuellen Them
- en aus der Ortschaft und Gelegenheit für Bürgerfragen.\nÖffentliche Si
- tzung mit Einwohnerfragestunde für direkte Anliegen aus dem Dorf.\nKonta
- kt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne Gewähr – aktueller 
- Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+UID:fj1j8vdmoho85bd70e7gf98300@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T110000
+SUMMARY:Fam. Gottesdienst in der Kapelle
+LOCATION:Kapelle Redderse
+DESCRIPTION:Danach Wanderung Richtung Lemmie\, anschl. Grünkohl essen. Ge
+ plante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\n
+ Angaben ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-
+ Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung
+DESCRIPTION:Erinnerung: Fam. Gottesdienst in der Kapelle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-03@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270320T100000
-DTEND;TZID=Europe/Berlin:20270320T130000
-SUMMARY:Redderse räumt auf
-LOCATION:Vorplatz DGH Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Gemeinsame Dorfputz-Aktion für ein sauberes Redderse – offe
- n für alle Einwohnerinnen und Einwohner.\nHandschuhe und Müllsäcke sin
- d vor Ort\; im Anschluss gibt es eine kleine Stärkung. Ideal auch für F
- amilien und Neubürger.\nKontakt: Götz & Ortsrat Redderse\n\nAngaben ohn
- e Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/r
- edderse/
+UID:61ut3k3cd11l934pv13emvi4t0@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270206T180000
+DTEND;TZID=Europe/Berlin:20270206T200000
+SUMMARY:Quiz Night im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:SSG lädt zum Rätselabend ein. Geplante Veranstaltung 2027 vo
+ n DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr – akt
+ ueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Redderse räumt auf
+DESCRIPTION:Erinnerung: Quiz Night im DGH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-04@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270412T190000
-DTEND;TZID=Europe/Berlin:20270412T210000
-SUMMARY:Stuhlkreis mit dem Ortsrat
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Offener Bürgerdialog mit dem Ortsrat im DGH zu Ideen\, Wünsc
- hen und aktuellen Themen rund um Redderse.\nKeine steife Tagesordnung –
-  lockeres Gespräch auf Augenhöhe für alle Generationen.\nKontakt: Orts
- bürgermeister Lutz Genzky\n\nAngaben ohne Gewähr – aktueller Stand: h
- ttps://dottoai.github.io/Dorf-Baukasten/redderse/
+UID:g8bb4e761hbhss7k476o2akr50@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270208T180000
+DTEND;TZID=Europe/Berlin:20270208T200000
+SUMMARY:Ortsratssitzung im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Stuhlkreis mit dem Ortsrat
+DESCRIPTION:Erinnerung: Ortsratssitzung im DGH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-05@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270522T140000
-DTEND;TZID=Europe/Berlin:20270522T163000
-SUMMARY:Ortsbegehung Redderse
-LOCATION:Vorplatz DGH Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Rundgang durch Redderse zu Wegen\, Grünflächen und Anliegen 
- direkt vor Ort. Alle Einwohnerinnen und Einwohner sind herzlich eingelade
- n.\nGemeinsamer Rundgang durch das Dorf – auch Teilstrecken sind proble
- mlos möglich.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne G
- ewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redd
- erse/
+UID:1i0shatdrerktbe26v855vv3pc@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270212T173000
+DTEND;TZID=Europe/Berlin:20270212T193000
+SUMMARY:Jahreshauptversammlung Freiw. Feuerwehr Redderse im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Ortsbegehung Redderse
+DESCRIPTION:Erinnerung: Jahreshauptversammlung Freiw. Feuerwehr Redderse i
+ m DGH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-06@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270703T110000
-DTEND;TZID=Europe/Berlin:20270703T180000
-SUMMARY:Dorffußball-Turnier
-LOCATION:Sportplatz Redderse\, 30989 Gehrden
-DESCRIPTION:Geselliger Fußball-Tag für Groß und Klein auf dem Sportplat
- z in Redderse.\nZum Mitspielen oder Anfeuern – für Essen und kalte Get
- ränke ist gesorgt.\nKontakt: Jehan Dietrich & Wolfgang Sturm\n\nAngaben 
- ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukaste
- n/redderse/
+UID:ugp557e2f11ihhdp43v0f4rngk@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270221T140000
+DTEND;TZID=Europe/Berlin:20270221T160000
+SUMMARY:Büchertausch bei Kaffee und Kuchen für alle im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Bei Kaffee und Kuchen für alle im DGH. Geplante Veranstaltung
+  2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr
+  – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Dorffußball-Turnier
+DESCRIPTION:Erinnerung: Büchertausch bei Kaffee und Kuchen für alle im D
+ GH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-07@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270705T193000
-DTEND;TZID=Europe/Berlin:20270705T213000
-SUMMARY:Öffentliche Ortsratssitzung (Sommersitzung)
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Öffentliche Sommer-Sitzung des Ortsrates Redderse im Dorfgeme
- inschaftshaus.\nÖffentliche Sitzung vor der Sommerpause inklusive Einwoh
- nerfragestunde.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne 
+UID:b2ko4oca0itklpo1723a53uasc@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270306T180000
+DTEND;TZID=Europe/Berlin:20270306T200000
+SUMMARY:Jahreshauptversammlung SSG Redderse
+LOCATION:Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Jahreshauptversammlung SSG Redderse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0bf01fq8l4fvhlb8kuej6o3j80@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270312T170000
+DTEND;TZID=Europe/Berlin:20270312T190000
+SUMMARY:Jahreshauptversammlung DRK Redderse
+LOCATION:Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Jahreshauptversammlung DRK Redderse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vicp4bstcraecu9mpg7eo4jk5s@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270320T090000
+DTEND;TZID=Europe/Berlin:20270320T110000
+SUMMARY:„Redderse räumt auf“ Treffen vor dem DGH
+LOCATION:Vor dem DGH Redderse
+DESCRIPTION:Treffen vor dem DGH. Geplante Veranstaltung 2027 von DRK\, FFW
+ \, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr – aktueller Stan
+ d: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: „Redderse räumt auf“ Treffen vor dem DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ko5oksr4rb80tf81ec27f2u34@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270325T180000
+DTEND;TZID=Europe/Berlin:20270325T200000
+SUMMARY:Kniffelturnier SSG lädt zum Spieleabend im DGH für alle ein
+LOCATION:DGH Redderse
+DESCRIPTION:SSG lädt zum Spieleabend im DGH für alle ein. Geplante Veran
+ staltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne
+  Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/re
+ dderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Kniffelturnier SSG lädt zum Spieleabend im DGH f
+ ür alle ein
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:naqvjifs4rsu8ji3bhq731kkuo@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270326T100000
+DTEND;TZID=Europe/Berlin:20270326T120000
+SUMMARY:Karfreitag Gottesdienst in der Kapelle
+LOCATION:Kapelle Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Karfreitag Gottesdienst in der Kapelle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:frlcg2q9ne1psmmnsegbr24avs@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270327T180000
+DTEND;TZID=Europe/Berlin:20270327T200000
+SUMMARY:Osterfeuer
+LOCATION:Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Osterfeuer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6s57o7bshlog4rogko4ejl3bo@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270329T080000
+DTEND;TZID=Europe/Berlin:20270329T090000
+SUMMARY:Osterkörbchen Eiersuchaktion für Kiddies
+LOCATION:Redderse
+DESCRIPTION:Eiersuchaktion für Kiddies. Geplante Veranstaltung 2027 von D
+ RK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr – aktuel
+ ler Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Osterkörbchen Eiersuchaktion für Kiddies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:g8ag1lbjurnpt3p3vsmug2am1c@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270329T090000
+DTEND;TZID=Europe/Berlin:20270329T110000
+SUMMARY:Ostergottesdienst in der Kapelle
+LOCATION:Kapelle Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Ostergottesdienst in der Kapelle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca2vbudqobrmms4pbe055008so@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270412T170000
+DTEND;TZID=Europe/Berlin:20270412T190000
+SUMMARY:„Stuhlkreis“ Bürgerrunde mit dem Ortsrat im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Bürgerrunde mit dem Ortsrat im DGH. Geplante Veranstaltung 20
+ 27 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr 
+ – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: „Stuhlkreis“ Bürgerrunde mit dem Ortsrat im D
+ GH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ig1orejaec2qrs3oqtemru1e8@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270430T153000
+DTEND;TZID=Europe/Berlin:20270430T173000
+SUMMARY:Maibaum aufstellen
+LOCATION:Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Maibaum aufstellen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aedmlua7t0l44u56ciaj5241c8@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270506T090000
+DTEND;TZID=Europe/Berlin:20270506T110000
+SUMMARY:Himmelfahrt Frühschoppen am Gerätehaus der FFW Redderse
+LOCATION:Gerätehaus der FFW Redderse
+DESCRIPTION:Himmelfahrt Frühschoppen am Gerätehaus der FFW Redderse. Gep
+ lante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nA
+ ngaben ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-B
+ aukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Himmelfahrt Frühschoppen am Gerätehaus der FFW R
+ edderse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:239esbtp8q71flfmg4gkpr13t8@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270522T090000
+DTEND;TZID=Europe/Berlin:20270522T110000
+SUMMARY:Ortsbegehung mit dem Ortsrat Treffen am DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Ortsbegehung mit dem Ortsrat\, Treffen am DGH. Geplante Verans
+ taltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne 
  Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/red
  derse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung (Sommersitzung)
+DESCRIPTION:Erinnerung: Ortsbegehung mit dem Ortsrat Treffen am DGH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-08@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20270906T190000
-DTEND;TZID=Europe/Berlin:20270906T210000
-SUMMARY:Stuhlkreis mit dem Ortsrat
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Bürgerdialog am Abend im Dorfgemeinschaftshaus zu anstehenden
-  Themen und Projekten im Dorf.\nOffener Herbst-Austausch – einfach vorb
- eikommen und mitreden.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngabe
- n ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukas
- ten/redderse/
+UID:70dagihsb4j2l5hi5tgic6kaig@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270618T160000
+DTEND;TZID=Europe/Berlin:20270618T180000
+SUMMARY:Bowle trifft Bratwurst – kulinarische DRK Veranstaltung für all
+ e im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Kulinarische DRK Veranstaltung für alle im DGH. Geplante Vera
+ nstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohn
+ e Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/r
+ edderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Stuhlkreis mit dem Ortsrat
+DESCRIPTION:Erinnerung: Bowle trifft Bratwurst – kulinarische DRK Verans
+ taltung für alle im DGH
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:t-09@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
-DTSTART;TZID=Europe/Berlin:20271129T193000
-DTEND;TZID=Europe/Berlin:20271129T213000
-SUMMARY:Öffentliche Ortsratssitzung (Jahresabschluss)
-LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
-DESCRIPTION:Öffentliche Jahresabschluss-Sitzung des Ortsrates Redderse im
-  Dorfgemeinschaftshaus.\nÖffentliche Jahresschluss-Sitzung mit Rückblic
- k auf 2027 und Ausblick auf 2028.\nKontakt: Ortsbürgermeister Lutz Genzk
- y\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github.io/
- Dorf-Baukasten/redderse/
+UID:q5j7dhl4tleqctg9lk45q6sh88@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270703T080000
+DTEND;TZID=Europe/Berlin:20270703T100000
+SUMMARY:Fußball auf dem „Boker“
+LOCATION:Auf dem „Boker“\, Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
 URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung (Jahresabschluss)
+DESCRIPTION:Erinnerung: Fußball auf dem „Boker“
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rulgaaabvp6n05senrit1mkp4s@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270705T170000
+DTEND;TZID=Europe/Berlin:20270705T190000
+SUMMARY:Ortsratssitzung im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Ortsratssitzung im DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:o35qpbkt2b6q8vrtd2uuh5ubm8@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270906T070000
+DTEND;TZID=Europe/Berlin:20270906T090000
+SUMMARY:„Stuhlkreis“ Bürgerrunde mit dem Ortsrat im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Bürgerrunde mit dem Ortsrat im DGH. Geplante Veranstaltung 20
+ 27 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr 
+ – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: „Stuhlkreis“ Bürgerrunde mit dem Ortsrat im D
+ GH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8744ofcpniq7dgplta9kjlgqoc@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20270911T080000
+DTEND;TZID=Europe/Berlin:20270911T160000
+SUMMARY:Gr. Feuerwehrtag in der Feuerwache Gehrden
+LOCATION:Feuerwache Gehrden\, Nordstr. 22
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Gr. Feuerwehrtag in der Feuerwache Gehrden
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:g8cfjsondueptajd3a1ink63k0@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271001T160000
+DTEND;TZID=Europe/Berlin:20271001T180000
+SUMMARY:Zwiebelkuchenessen DRK Veranstaltung für alle im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:DRK Veranstaltung für alle im DGH. Geplante Veranstaltung 202
+ 7 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr –
+  aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Zwiebelkuchenessen DRK Veranstaltung für alle im 
+ DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ppluuog7pol9pihptimhfq3f8s@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271003T090000
+DTEND;TZID=Europe/Berlin:20271003T110000
+SUMMARY:Erntedankfest Gottesdienst anschl. Kürbissuppe Hof Winterberg
+LOCATION:Hof Winterberg\, Redderse
+DESCRIPTION:Erntedankfest Gottesdienst anschl. Kürbissuppe Hof Winterberg
+ . Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.
+ \n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github.io/D
+ orf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Erntedankfest Gottesdienst anschl. Kürbissuppe Ho
+ f Winterberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:od2j7tdk2und5ikbhbkmj4acks@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271029T160000
+DTEND;TZID=Europe/Berlin:20271029T180000
+SUMMARY:Laternenumzug DRK u. FFW laden zu Treffen a. FW Gerätehaus ein
+LOCATION:FW Gerätehaus Redderse
+DESCRIPTION:DRK u. FFW laden zu Treffen a. FW Gerätehaus ein. Geplante Ve
+ ranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben o
+ hne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten
+ /redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Laternenumzug DRK u. FFW laden zu Treffen a. FW Ge
+ rätehaus ein
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pdmpfpv96dvh291osdp7rm6aok@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271031T150000
+DTEND;TZID=Europe/Berlin:20271031T170000
+SUMMARY:Reformationstag\, Veranstaltung an der Kapelle
+LOCATION:Kapelle Redderse
+DESCRIPTION:Veranstaltung an der Kapelle. Geplante Veranstaltung 2027 von 
+ DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr – aktue
+ ller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Reformationstag\, Veranstaltung an der Kapelle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:032r78f68allg3g9irrp31nkbg@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271106T173000
+DTEND;TZID=Europe/Berlin:20271106T193000
+SUMMARY:Wurst- und Käse essen SSG Veranstaltung für alle im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:SSG Veranstaltung für alle im DGH. Geplante Veranstaltung 202
+ 7 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr –
+  aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wurst- und Käse essen SSG Veranstaltung für alle
+  im DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:g7s8n6qr0nhu8k7u79abto7u3c@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271114T100000
+DTEND;TZID=Europe/Berlin:20271114T120000
+SUMMARY:Volkstrauertag Gottesdienst anschl. Gedenkveranstaltung a. Ehrenma
+ l
+LOCATION:Ehrenmal Redderse
+DESCRIPTION:Volkstrauertag Gottesdienst anschl. Gedenkveranstaltung a. Ehr
+ enmal. Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in Redd
+ erse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github
+ .io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Volkstrauertag Gottesdienst anschl. Gedenkveransta
+ ltung a. Ehrenmal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60905rc12ol1hdnumoaqn0a50c@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271129T180000
+DTEND;TZID=Europe/Berlin:20271129T200000
+SUMMARY:Ortsratssitzung im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Ortsratssitzung im DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urid0789bl3v5rocuass52e568@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271203T140000
+DTEND;TZID=Europe/Berlin:20271203T160000
+SUMMARY:Adventskaffee DRK Veranstaltung für alle im DGH
+LOCATION:DGH Redderse
+DESCRIPTION:DRK Veranstaltung für alle im DGH. Geplante Veranstaltung 202
+ 7 von DRK\, FFW\, SSG u. Ortsrat in Redderse.\n\nAngaben ohne Gewähr –
+  aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Adventskaffee DRK Veranstaltung für alle im DGH
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3oar8mfosel6t3pfsqu4vmtlnk@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271204T153000
+DTEND;TZID=Europe/Berlin:20271204T173000
+SUMMARY:Weihnachtsmarkt vor dem DGH für alle
+LOCATION:Vor dem DGH Redderse
+DESCRIPTION:Für alle. Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. 
+ Ortsrat in Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https:/
+ /dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Weihnachtsmarkt vor dem DGH für alle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5fictp3g02bucujgvs5s44bj00@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271224T140000
+DTEND;TZID=Europe/Berlin:20271224T160000
+SUMMARY:Weihnachtskrippenspiel auf dem Hof Winterberg
+LOCATION:Hof Winterberg\, Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Weihnachtskrippenspiel auf dem Hof Winterberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sg8sm0i5il6qe4blgsm34759ng@google.com@redderse.dorfkalender
+DTSTAMP:20261208T135242Z
+DTSTART;TZID=Europe/Berlin:20271224T180000
+DTEND;TZID=Europe/Berlin:20271224T183000
+SUMMARY:Heiligabend Gottesdienst auf dem Hof Winterberg
+LOCATION:Hof Winterberg\, Redderse
+DESCRIPTION:Geplante Veranstaltung 2027 von DRK\, FFW\, SSG u. Ortsrat in 
+ Redderse.\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.gi
+ thub.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Heiligabend Gottesdienst auf dem Hof Winterberg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:w-tischtennis-di@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
+DTSTAMP:20261208T135242Z
 DTSTART;TZID=Europe/Berlin:20270202T190000
 DTEND;TZID=Europe/Berlin:20270202T220000
 RRULE:FREQ=WEEKLY;BYDAY=TU
@@ -221,7 +646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:w-kinderturnen-mi@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
+DTSTAMP:20261208T135242Z
 DTSTART;TZID=Europe/Berlin:20270203T150000
 DTEND;TZID=Europe/Berlin:20270203T170000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -243,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:w-gesang-do@redderse.dorfkalender
-DTSTAMP:20261208T135220Z
+DTSTAMP:20261208T135242Z
 DTSTART;TZID=Europe/Berlin:20270204T190000
 DTEND;TZID=Europe/Berlin:20270204T203000
 RRULE:FREQ=WEEKLY;BYDAY=TH
