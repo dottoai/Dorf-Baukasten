@@ -1,0 +1,12 @@
+{
+  "basisUrl": "https://dottoai.github.io/Dorf-Baukasten/",
+  "github": {
+    "owner": "dottoai",
+    "repo": "Dorf-Baukasten",
+    "branch": "main"
+  },
+  "orte": [
+    "musterdorf",
+    "redderse"
+  ]
+}

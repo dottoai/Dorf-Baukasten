@@ -1,0 +1,561 @@
+{
+  "demo": true,
+  "ort": {
+    "name": "Musterdorf",
+    "bezeichnung": "Ortschaft",
+    "gemeinde": "Stadt Beispielstadt",
+    "jahr": 2027
+  },
+  "design": {
+    "palette": "kuestenblau",
+    "landschaft": "flachland",
+    "wappen": {
+      "typ": "initiale"
+    }
+  },
+  "texte": {
+    "demoHinweis": "Beispielseite: Musterdorf ist erfunden. So könnte der Dorfkalender für deinen Ort aussehen.",
+    "untertitel": "Was im Dorf los ist – von der Ortsratssitzung bis zum Mühlentag. Zum Vormerken, Mitmachen und Weitersagen.",
+    "herausgeber": "Ortsrat und Vereine",
+    "panoramaWest": "Abendlicht über der Marsch",
+    "panoramaOst": "Morgensonne über dem Mühlenberg",
+    "panoramaBeschreibung": "Silhouette von Musterdorf mit Kirche, Windmühle, Dorfgemeinschaftshaus und Feuerwehr",
+    "wochenplanHinweis": "Einige Zeiten werden noch mit den Vereinen abgestimmt und hier ergänzt."
+  },
+  "kontakt": {
+    "email": "ortsrat@musterdorf.example"
+  },
+  "links": {
+    "seite": "",
+    "termineFeed": "",
+    "kalenderAbo": "auto",
+    "whatsapp": "",
+    "formular": ""
+  },
+  "aktuelles": [
+    {
+      "art": "warnung",
+      "titel": "Lindenplatz gesperrt:",
+      "text": "Wegen Bauarbeiten ist der Lindenplatz bis Mitte Februar nur zu Fuß erreichbar.",
+      "bis": "2027-02-15"
+    },
+    {
+      "art": "info",
+      "titel": "Neu:",
+      "text": "Alle Termine gibt es jetzt als Kalender-Abo – Änderungen landen automatisch auf dem Handy.",
+      "bis": "2027-01-31"
+    }
+  ],
+  "rechtliches": {
+    "geprueft": false,
+    "stand": "2026-12-07",
+    "verantwortlich": {
+      "name": "Ortsrat Musterdorf (Beispiel)",
+      "vertreten": "die Ortsbürgermeisterin",
+      "anschrift": "Lindenplatz 3\n12345 Musterdorf",
+      "email": "ortsrat@musterdorf.example"
+    },
+    "hosting": {
+      "name": "GitHub Pages",
+      "anbieter": "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA"
+    },
+    "aufsicht": {
+      "name": "die Datenschutz-Aufsichtsbehörde des Bundeslandes (Beispiel)"
+    },
+    "barrierefreiheit": {
+      "stand_vereinbarkeit": "teilweise",
+      "erstellt": "2026-12-07"
+    }
+  },
+  "service": [
+    {
+      "gruppe": "Stadt Beispielstadt",
+      "label": "Bürgerbüro",
+      "wert": "01234 567-0",
+      "hinweis": "Beispielnummer"
+    },
+    {
+      "gruppe": "Stadt Beispielstadt",
+      "label": "Abfuhrkalender",
+      "hinweis": "Link zum örtlichen Entsorger"
+    },
+    {
+      "gruppe": "Im Ort",
+      "label": "Ortsrat",
+      "wert": "ortsrat@musterdorf.example"
+    }
+  ],
+  "wahrzeichen": [
+    {
+      "id": "kirche",
+      "typ": "kirche",
+      "x": 70,
+      "titel": "Dorfkirche",
+      "pill": "Dorfkirche",
+      "text": "Die Backsteinkirche mit dem spitzen Turm ist der älteste Bau im Ort. Hier finden Gottesdienste, Konzerte und im Advent das Turmblasen statt.",
+      "meta": "Kirchstraße 1 (Beispiel)"
+    },
+    {
+      "typ": "baeume",
+      "x": 205
+    },
+    {
+      "id": "muehle",
+      "typ": "muehle",
+      "x": 290,
+      "titel": "Windmühle",
+      "pill": "Windmühle",
+      "text": "Die restaurierte Galerieholländer-Mühle wird vom Mühlenverein betreut. Am Deutschen Mühlentag dreht sie sich für Besucherinnen und Besucher.",
+      "meta": "Am Mühlenberg (Beispiel)"
+    },
+    {
+      "id": "dgh",
+      "typ": "dgh",
+      "x": 440,
+      "titel": "Dorfgemeinschaftshaus",
+      "pill": "Dorfgemeinschaftshaus",
+      "text": "Treffpunkt für Vereine, Ortsratssitzungen und Feiern. Der Saal kann über den Ortsrat gebucht werden.",
+      "meta": "Lindenplatz 3 (Beispiel)"
+    },
+    {
+      "typ": "baeume",
+      "x": 610
+    },
+    {
+      "id": "feuerwehr",
+      "typ": "feuerwehr",
+      "x": 690,
+      "titel": "Feuerwehrhaus",
+      "pill": "Feuerwehrhaus",
+      "text": "Zuhause der Freiwilligen Feuerwehr und der Jugendfeuerwehr. Am Dienstabend ist das Tor offen – Neugierige sind willkommen.",
+      "meta": "Wiesenweg 7 (Beispiel)"
+    },
+    {
+      "id": "hof",
+      "typ": "hof",
+      "x": 845,
+      "titel": "Hofladen",
+      "pill": "Hofladen",
+      "text": "Der Hofladen am Ortsrand verkauft Eier, Kartoffeln und Saft aus der Region – samstags mit Kaffee unter der Linde.",
+      "meta": "Feldweg 12 (Beispiel)"
+    }
+  ],
+  "termine": [
+    {
+      "id": "m-01",
+      "titel": "Neujahrsempfang",
+      "start": "2027-01-10T11:00:00",
+      "ende": "2027-01-10T13:30:00",
+      "ort": "Dorfgemeinschaftshaus",
+      "adresse": "Lindenplatz 3, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Dorfleben",
+      "offen": true,
+      "kontakt": "Ortsrat Musterdorf",
+      "hinweis": "Mit Rückblick auf das vergangene Jahr und Sekt oder Saft.",
+      "beschreibung": "Das Dorf startet gemeinsam ins neue Jahr – mit kurzen Grußworten und viel Zeit zum Klönen."
+    },
+    {
+      "id": "m-02",
+      "titel": "Öffentliche Ortsratssitzung",
+      "start": "2027-02-22T19:30:00",
+      "ende": "2027-02-22T21:30:00",
+      "ort": "Dorfgemeinschaftshaus",
+      "adresse": "Lindenplatz 3, Musterdorf",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsrat",
+      "offen": true,
+      "kontakt": "Ortsbürgermeisterin",
+      "hinweis": "Zu Beginn gibt es eine Einwohnerfragestunde.",
+      "beschreibung": "Aktuelle Themen aus der Ortschaft. Alle Einwohnerinnen und Einwohner können zuhören und Fragen stellen."
+    },
+    {
+      "id": "m-03",
+      "titel": "Frühjahrsputz im Dorf",
+      "start": "2027-03-20T10:00:00",
+      "ende": "2027-03-20T13:00:00",
+      "ort": "Treffpunkt Feuerwehrhaus",
+      "adresse": "Wiesenweg 7, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Dorfpflege",
+      "offen": true,
+      "kontakt": "Ortsrat Musterdorf",
+      "hinweis": "Handschuhe und Säcke liegen bereit, danach gibt es Erbsensuppe.",
+      "beschreibung": "Gemeinsam sammeln wir Müll an Wegen, Gräben und am Spielplatz."
+    },
+    {
+      "id": "m-04",
+      "titel": "Osterfeuer",
+      "start": "2027-03-27T19:00:00",
+      "ende": "2027-03-27T23:00:00",
+      "ort": "Festwiese am Mühlenberg",
+      "adresse": "Am Mühlenberg, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Feste",
+      "offen": true,
+      "kontakt": "Freiwillige Feuerwehr",
+      "hinweis": "Grünschnitt kann am Vormittag angeliefert werden.",
+      "beschreibung": "Die Feuerwehr entzündet das Osterfeuer, dazu gibt es Bratwurst und Getränke.",
+      "status": "abgesagt",
+      "statusHinweis": "Wegen Trockenheit abgesagt – es gilt Waldbrandgefahr."
+    },
+    {
+      "id": "m-05",
+      "titel": "Maibaum aufstellen",
+      "start": "2027-04-30T18:00:00",
+      "ende": "2027-04-30T22:00:00",
+      "ort": "Lindenplatz",
+      "adresse": "Lindenplatz, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Feste",
+      "offen": true,
+      "kontakt": "Sportverein",
+      "hinweis": "",
+      "beschreibung": "Mit Musik des Posaunenchors und Tanz in den Mai."
+    },
+    {
+      "id": "m-06",
+      "titel": "Deutscher Mühlentag",
+      "start": "2027-05-17T10:00:00",
+      "ende": "2027-05-17T17:00:00",
+      "ort": "Windmühle",
+      "adresse": "Am Mühlenberg, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Kultur",
+      "offen": true,
+      "kontakt": "Mühlenverein",
+      "hinweis": "Führungen zur vollen Stunde, Kinder mahlen ihr eigenes Mehl.",
+      "beschreibung": "Am Pfingstmontag öffnet die Mühle ihre Türen – mit Kaffee, Kuchen und frischem Brot aus dem Backhaus."
+    },
+    {
+      "id": "m-07",
+      "titel": "Dorffest",
+      "start": "2027-08-21T14:00:00",
+      "ende": "2027-08-21T23:00:00",
+      "ort": "Lindenplatz",
+      "adresse": "Lindenplatz, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Feste",
+      "offen": true,
+      "kontakt": "Alle Vereine",
+      "hinweis": "Helferinnen und Helfer bitte beim Sportverein melden.",
+      "beschreibung": "Spiele für Kinder, Kaffeetafel, Feuerwehr zum Anfassen und abends Livemusik.",
+      "status": "verschoben",
+      "statusHinweis": "Neuer Termin: Samstag, 21. August (statt 14. August)."
+    },
+    {
+      "id": "m-08",
+      "titel": "Ortsbegehung",
+      "start": "2027-09-11T14:00:00",
+      "ende": "2027-09-11T16:30:00",
+      "ort": "Treffpunkt Dorfgemeinschaftshaus",
+      "adresse": "Lindenplatz 3, Musterdorf",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsrat",
+      "offen": true,
+      "kontakt": "Ortsbürgermeisterin",
+      "hinweis": "Teilstrecken sind möglich.",
+      "beschreibung": "Rundgang zu Wegen, Grünflächen und Anliegen direkt vor Ort."
+    },
+    {
+      "id": "m-09",
+      "titel": "Laternenumzug",
+      "start": "2027-11-11T17:30:00",
+      "ende": "2027-11-11T19:00:00",
+      "ort": "Start an der Kirche",
+      "adresse": "Kirchstraße 1, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Kinder & Familien",
+      "offen": true,
+      "kontakt": "Kirchengemeinde",
+      "hinweis": "Die Feuerwehr sichert den Weg.",
+      "beschreibung": "Zum Martinstag ziehen wir mit Laternen durchs Dorf, am Ende gibt es Kinderpunsch."
+    },
+    {
+      "id": "m-10",
+      "titel": "Öffentliche Ortsratssitzung",
+      "start": "2027-11-29T19:30:00",
+      "ende": "2027-11-29T21:30:00",
+      "ort": "Dorfgemeinschaftshaus",
+      "adresse": "Lindenplatz 3, Musterdorf",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsrat",
+      "offen": true,
+      "kontakt": "Ortsbürgermeisterin",
+      "hinweis": "Mit Einwohnerfragestunde.",
+      "beschreibung": "Jahresabschluss-Sitzung mit Rückblick und Ausblick."
+    },
+    {
+      "id": "m-11",
+      "titel": "Adventsmarkt an der Mühle",
+      "start": "2027-12-04T15:00:00",
+      "ende": "2027-12-04T20:00:00",
+      "ort": "Windmühle",
+      "adresse": "Am Mühlenberg, Musterdorf",
+      "kategorie": "dorf",
+      "kategorieLabel": "Feste",
+      "offen": true,
+      "kontakt": "Mühlenverein",
+      "hinweis": "",
+      "beschreibung": "Selbstgemachtes, Glühwein und Turmblasen zum Abschluss."
+    }
+  ],
+  "wochenplanFilter": [
+    {
+      "id": "sport",
+      "label": "Sport & Bewegung"
+    },
+    {
+      "id": "kids",
+      "label": "Kinder & Jugend"
+    },
+    {
+      "id": "feuerwehr",
+      "label": "Feuerwehr"
+    },
+    {
+      "id": "gemeinschaft",
+      "label": "Gemeinschaft"
+    }
+  ],
+  "wochenplan": [
+    {
+      "id": "w-spiele",
+      "tage": [
+        1
+      ],
+      "zeit": "15:00–17:00",
+      "zeitLang": "Montags 15:00–17:00 Uhr",
+      "titel": "Spielenachmittag",
+      "verein": "Seniorenkreis",
+      "ort": "Dorfgemeinschaftshaus",
+      "tags": [
+        "gemeinschaft"
+      ],
+      "text": "Karten, Brettspiele und Kaffee – für alle, die gern in Gesellschaft sind.",
+      "kontakt": "Seniorenkreis Musterdorf",
+      "rrule": "FREQ=WEEKLY;BYDAY=MO",
+      "serienStart": "2027-02-01T15:00:00",
+      "serienEnde": "2027-02-01T17:00:00"
+    },
+    {
+      "id": "w-lauf",
+      "tage": [
+        2
+      ],
+      "zeit": "18:00",
+      "zeitLang": "Dienstags ab 18:00 Uhr",
+      "titel": "Lauftreff",
+      "verein": "Sportverein",
+      "ort": "Treffpunkt Lindenplatz",
+      "tags": [
+        "sport"
+      ],
+      "text": "Gemütliche Runde über Feldwege, Tempo nach Gruppe. Auch Walkerinnen und Walker sind willkommen.",
+      "kontakt": "Sportverein Musterdorf",
+      "rrule": "FREQ=WEEKLY;BYDAY=TU",
+      "serienStart": "2027-02-02T18:00:00",
+      "serienEnde": "2027-02-02T19:00:00"
+    },
+    {
+      "id": "w-turnen",
+      "tage": [
+        3
+      ],
+      "zeit": "16:00–17:00",
+      "zeitLang": "Mittwochs 16:00–17:00 Uhr",
+      "titel": "Kinderturnen",
+      "verein": "Sportverein",
+      "ort": "Dorfgemeinschaftshaus",
+      "tags": [
+        "sport",
+        "kids"
+      ],
+      "text": "Klettern, Springen, Toben – für Kinder von 3 bis 6 Jahren.",
+      "gruppen": "3 bis 6 Jahre",
+      "kontakt": "Sportverein Musterdorf",
+      "rrule": "FREQ=WEEKLY;BYDAY=WE",
+      "serienStart": "2027-02-03T16:00:00",
+      "serienEnde": "2027-02-03T17:00:00"
+    },
+    {
+      "id": "w-feuerwehr",
+      "tage": [
+        3
+      ],
+      "tagLabel": "Mittwoch (14-täglich)",
+      "zeit": "19:30",
+      "zeitLang": "Jeden 2. Mittwoch ab 19:30 Uhr",
+      "titel": "Dienstabend",
+      "verein": "Freiwillige Feuerwehr",
+      "ort": "Feuerwehrhaus",
+      "tags": [
+        "feuerwehr"
+      ],
+      "text": "Übung, Technik und Kameradschaft. Wer einsteigen möchte, schaut einfach vorbei.",
+      "kontakt": "Ortsbrandmeister",
+      "rrule": "FREQ=WEEKLY;INTERVAL=2;BYDAY=WE",
+      "serienStart": "2027-02-03T19:30:00",
+      "serienEnde": "2027-02-03T21:30:00"
+    },
+    {
+      "id": "w-chor",
+      "tage": [
+        4
+      ],
+      "zeit": "19:00",
+      "zeitLang": "Donnerstags ab 19:00 Uhr",
+      "titel": "Chorprobe",
+      "verein": "Posaunen- und Gemischter Chor",
+      "ort": "Kirche",
+      "tags": [
+        "gemeinschaft"
+      ],
+      "text": "Singen und Blasen für alle Stimmen. Notenkenntnisse sind kein Muss.",
+      "kontakt": "Kirchengemeinde",
+      "rrule": "FREQ=WEEKLY;BYDAY=TH",
+      "serienStart": "2027-02-04T19:00:00",
+      "serienEnde": "2027-02-04T20:30:00"
+    },
+    {
+      "id": "w-jugend",
+      "tage": [
+        5
+      ],
+      "zeit": "",
+      "titel": "Jugendtreff",
+      "verein": "Jugendfeuerwehr",
+      "ort": "Feuerwehrhaus",
+      "tags": [
+        "feuerwehr",
+        "kids"
+      ],
+      "text": "Für alle ab 10 Jahren: Technik, Spiele und Ausflüge.",
+      "kontakt": "Jugendwart (folgt)"
+    },
+    {
+      "id": "w-muehle",
+      "offen": true,
+      "zeit": "",
+      "titel": "Arbeitseinsatz an der Mühle",
+      "verein": "Mühlenverein",
+      "ort": "Windmühle",
+      "tags": [
+        "gemeinschaft"
+      ],
+      "text": "Pflegen, reparieren, Kaffee trinken. Die Termine werden im Frühjahr festgelegt.",
+      "kontakt": "Mühlenverein"
+    }
+  ],
+  "vereine": [
+    {
+      "id": "neu",
+      "titel": "Neu in Musterdorf",
+      "kurz": "Erste Schritte und wen du fragen kannst",
+      "rubrik": "Herzlich willkommen",
+      "absaetze": [
+        "Alle Termine mit „Offen für alle“ und alle Angebote im Wochenplan sind ohne Mitgliedschaft offen. Am leichtesten kommst du beim Dorffest oder beim Frühjahrsputz ins Gespräch.",
+        "Fragen zum Ort beantwortet der Ortsrat."
+      ],
+      "fakten": [
+        {
+          "label": "Ortsrat",
+          "wert": "ortsrat@musterdorf.example"
+        }
+      ],
+      "wochenplanFilter": "all",
+      "wochenplanLabel": "Alle Wochenangebote ansehen",
+      "ideeButton": true
+    },
+    {
+      "id": "ortsrat",
+      "titel": "Ortsrat",
+      "kurz": "Sitzungen, Begehungen, offenes Ohr",
+      "rubrik": "Vertretung der Ortschaft",
+      "absaetze": [
+        "Der Ortsrat vertritt die Ortschaft gegenüber der Stadt und unterstützt Vereine und Nachbarschaften.",
+        "Sitzungen sind öffentlich und beginnen mit einer Einwohnerfragestunde."
+      ],
+      "fakten": [
+        {
+          "label": "Ortsbürgermeisterin",
+          "wert": "Name folgt (Beispiel)"
+        },
+        {
+          "label": "E-Mail",
+          "wert": "ortsrat@musterdorf.example"
+        }
+      ],
+      "ideeButton": true
+    },
+    {
+      "id": "sport",
+      "titel": "Sportverein",
+      "kurz": "Lauftreff, Kinderturnen, Maibaum",
+      "rubrik": "Bewegung für alle",
+      "absaetze": [
+        "Vom Kinderturnen bis zum Lauftreff – im Sportverein zählt der Spaß, nicht die Leistung."
+      ],
+      "fakten": [
+        {
+          "label": "Kontakt",
+          "wert": "Vorstand (Beispiel)"
+        }
+      ],
+      "wochenplanFilter": "sport",
+      "wochenplanLabel": "Sportangebote im Wochenplan"
+    },
+    {
+      "id": "feuerwehr",
+      "titel": "Freiwillige Feuerwehr",
+      "kurz": "Einsatzabteilung und Jugendfeuerwehr",
+      "rubrik": "Sicherheit und Kameradschaft",
+      "absaetze": [
+        "Die Feuerwehr sorgt für Brandschutz und Hilfe im Ort und richtet das Osterfeuer aus.",
+        "Quereinsteigerinnen und Quereinsteiger sind willkommen."
+      ],
+      "fakten": [
+        {
+          "label": "Standort",
+          "wert": "Feuerwehrhaus, Wiesenweg 7"
+        }
+      ],
+      "wochenplanFilter": "feuerwehr",
+      "wochenplanLabel": "Feuerwehr im Wochenplan"
+    },
+    {
+      "id": "muehle",
+      "titel": "Mühlenverein",
+      "kurz": "Pflege der Windmühle, Mühlentag",
+      "rubrik": "Heimat und Handwerk",
+      "absaetze": [
+        "Der Mühlenverein erhält die Windmühle und öffnet sie am Mühlentag und zum Adventsmarkt."
+      ],
+      "fakten": [
+        {
+          "label": "Mitmachen",
+          "wert": "Arbeitseinsätze im Frühjahr"
+        }
+      ],
+      "wochenplanFilter": "gemeinschaft",
+      "wochenplanLabel": "Gemeinschaft im Wochenplan"
+    },
+    {
+      "id": "kirche",
+      "titel": "Kirchengemeinde",
+      "kurz": "Gottesdienste, Chor, Laternenumzug",
+      "rubrik": "Glaube und Begegnung",
+      "absaetze": [
+        "Die Kirchengemeinde lädt zu Gottesdiensten, Chorproben und zum Laternenumzug ein."
+      ],
+      "fakten": [
+        {
+          "label": "Ort",
+          "wert": "Dorfkirche, Kirchstraße 1"
+        }
+      ],
+      "wochenplanFilter": "gemeinschaft",
+      "wochenplanLabel": "Chor im Wochenplan"
+    }
+  ]
+}

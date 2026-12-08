@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorfkalender pflegen</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="../baukasten/dorf.css" />
+  <style>
+    body { background: var(--bg); }
+    .ed-top { background: var(--p-deep); color: #fff; }
+    .ed-top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; padding-top: 0.8rem; padding-bottom: 0.8rem; }
+    .ed-top h1 { font-family: var(--serif); font-size: 1.5rem; font-weight: 700; margin-right: auto; }
+    .ed-top label { font-size: 0.9rem; }
+    .ed-top select { margin-left: 0.4rem; padding: 0.35rem 0.5rem; border-radius: var(--r-sm); border: none; font: 600 0.95rem var(--sans); }
+    .ed-state { font-size: 0.88rem; color: var(--on-hero); }
+    .ed-tabs { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1.2rem 0 1rem; border-bottom: 2px solid var(--p-dark); }
+    .ed-tab { background: none; border: none; padding: 0.55rem 0.9rem; font: 600 0.95rem var(--sans); color: var(--muted); cursor: pointer; border-radius: var(--r-sm) var(--r-sm) 0 0; }
+    .ed-tab[aria-selected="true"] { background: var(--p-dark); color: #fff; }
+    .ed-help { color: var(--muted); font-size: 0.93rem; margin-bottom: 0.9rem; max-width: 70ch; }
+    .ed-item { background: #fff; border: 1px solid var(--line); border-radius: var(--r-sm); margin-bottom: 0.6rem; }
+    .ed-item > summary { list-style: none; cursor: pointer; padding: 0.7rem 0.9rem; display: flex; gap: 0.8rem; align-items: baseline; }
+    .ed-item > summary::-webkit-details-marker { display: none; }
+    .ed-item > summary::before { content: "▸"; color: var(--p); }
+    .ed-item[open] > summary::before { content: "▾"; }
+    .ed-item[open] > summary { border-bottom: 1px solid var(--line); }
+    .ed-sum-date { font-weight: 700; color: var(--p-dark); min-width: 6.5rem; font-variant-numeric: tabular-nums; }
+    .ed-sum-title { font-weight: 600; }
+    .ed-sum-flag { margin-left: auto; font-size: 0.8rem; font-weight: 700; border-radius: 4px; padding: 0.05rem 0.45rem; }
+    .ed-sum-flag.abgesagt { background: #fde2e2; color: #8f1d1d; }
+    .ed-sum-flag.verschoben { background: #fbeed6; color: #6c3d05; }
+    .ed-sum-flag.fehler { background: #fde2e2; color: #8f1d1d; }
+    .ed-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.7rem 1rem; padding: 0.9rem; }
+    .ed-grid .wide { grid-column: 1 / -1; }
+    .ed-grid label { display: block; font-weight: 600; font-size: 0.88rem; margin-bottom: 0.2rem; }
+    .ed-grid label.check { display: flex; gap: 0.5rem; align-items: center; margin-top: 1.6rem; font-size: 0.95rem; }
+    .ed-grid .hint { font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+    .ed-grid textarea { min-height: 4.5rem; resize: vertical; }
+    .ed-days { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; }
+    .ed-days label { font-weight: 500; display: inline-flex; gap: 0.3rem; align-items: center; }
+    .ed-item-actions { display: flex; gap: 0.5rem; padding: 0 0.9rem 0.9rem; }
+    .ed-add { margin-top: 0.4rem; }
+    .ed-danger { color: #8f1d1d !important; border-color: #e7b4b4 !important; }
+    .ed-json { width: 100%; min-height: 26rem; font: 0.85rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .ed-bar { position: sticky; bottom: 0; background: #fff; border-top: 1px solid var(--line); margin-top: 2rem; box-shadow: 0 -6px 18px rgba(0,0,0,0.06); }
+    .ed-bar .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+    .ed-bar .spacer { margin-left: auto; font-size: 0.88rem; color: var(--muted); }
+    .ed-errors { background: #fdf0f0; border: 1px solid #f3c7c7; color: #8f1d1d; border-radius: var(--r-sm); padding: 0.7rem 1rem; margin-bottom: 1rem; }
+    .ed-errors ul { margin-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="ed-top"><div class="wrap">
+      <h1>Dorfkalender pflegen</h1>
+      <label>Ort <select id="ortWahl"></select></label>
+      <span class="ed-state" id="state">Lädt …</span>
+    </div></div>
+    <main class="wrap">
+      <div class="ed-tabs" role="tablist" id="tabs"></div>
+      <div id="errors" class="ed-errors hidden" role="alert"></div>
+      <div id="panel"></div>
+    </main>
+    <div class="ed-bar"><div class="wrap">
+      <button class="btn btn-ghost" style="color:var(--p-dark);border-color:var(--line)" id="previewBtn" type="button">Vorschau ansehen</button>
+      <button class="btn btn-light" style="border:1px solid var(--line)" id="downloadBtn" type="button">Als Datei herunterladen</button>
+      <button class="btn btn-primary" id="githubBtn" type="button">Auf GitHub speichern</button>
+      <span class="spacer" id="dirty"></span>
+    </div></div>
+
+    <div id="ghModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="ghH"><div class="modal-card">
+      <div class="modal-head"><h3 id="ghH">Auf GitHub speichern</h3><button class="close-x" type="button" data-close aria-label="Schließen">×</button></div>
+      <p class="form-info">Die Änderungen werden direkt im Projekt gespeichert. Danach aktualisiert sich die Seite nach ein bis zwei Minuten von selbst – inklusive Kalender-Abo.</p>
+      <div class="form-group"><label for="ghToken">Zugangsschlüssel (GitHub-Token)</label>
+        <input id="ghToken" class="field" type="password" autocomplete="off" placeholder="github_pat_…" />
+        <p class="ed-help" style="margin:0.35rem 0 0">Einmalig auf github.com unter Settings → Developer settings → Fine-grained tokens erstellen: nur dieses Repository, Berechtigung „Contents: Read and write“. Der Schlüssel wird nirgends hingeschickt außer an GitHub.</p></div>
+      <div class="form-group"><label class="check"><input id="ghRemember" type="checkbox" /><span>Für diese Browser-Sitzung merken</span></label></div>
+      <div class="form-group"><label for="ghMsg">Was wurde geändert? (optional)</label><input id="ghMsg" class="field" type="text" placeholder="z. B. Osterfeuer abgesagt" /></div>
+      <details><summary class="ed-help" style="cursor:pointer">Projekt-Einstellungen</summary>
+        <div class="ed-grid" style="padding:0.5rem 0">
+          <div><label for="ghOwner">Besitzer</label><input id="ghOwner" class="field" /></div>
+          <div><label for="ghRepo">Repository</label><input id="ghRepo" class="field" /></div>
+          <div><label for="ghBranch">Branch</label><input id="ghBranch" class="field" /></div>
+        </div></details>
+      <div id="ghError" class="form-error hidden" role="alert"></div>
+      <button id="ghSave" class="btn btn-primary" type="button" style="width:100%">Jetzt speichern</button>
+    </div></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="editor.js"></script>
+</body>
+</html>

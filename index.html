@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorf-Baukasten – Vorschau</title>
+  <meta name="description" content="Vorschau des Dorf-Baukastens: Musterdorf und Redderse aus derselben Vorlage." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#12301f" />
+  <link rel="stylesheet" href="baukasten/dorf.css" />
+  <style>
+    .intro { padding: 3rem 0 1rem; max-width: 40rem; }
+    .intro h1 { font-family: var(--serif); font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.05; color: var(--p-deep); }
+    .intro p { margin-top: 0.8rem; color: var(--muted); }
+    .orte { list-style: none; border-top: 2px solid var(--p-dark); margin-top: 2rem; }
+    .orte li { border-bottom: 1px solid var(--line); }
+    .orte a { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; padding: 1.1rem 0.2rem; text-decoration: none; color: var(--ink); }
+    .orte a:hover .ort-name { text-decoration: underline; text-underline-offset: 4px; }
+    .ort-name { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--p-dark); }
+    .ort-info { grid-column: 1; color: var(--muted); }
+    .ort-go { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-weight: 600; color: var(--p-dark); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="intro">
+      <h1>Dorf-Baukasten</h1>
+      <p>Eine Vorlage, viele Orte: Jede Ortsseite entsteht aus einer einzigen Datendatei mit Terminen, Wochenplan, Vereinen, Farben und Landschaft. Diese Vorschau zeigt zwei Orte aus derselben Vorlage.</p>
+    </section>
+    <ul class="orte">
+      <li><a href="musterdorf/"><span class="ort-name">Musterdorf</span><span class="ort-info">Erfundener Beispielort – Flachland mit Windmühle, Beispiele für Absage und Hinweise</span><span class="ort-go">Ansehen</span></a></li>
+      <li><a href="redderse/"><span class="ort-name">Redderse</span><span class="ort-info">Pilotdorf – Deister und Gehrdener Berg</span><span class="ort-go">Ansehen</span></a></li>
+      <li><a href="editor/"><span class="ort-name">Editor</span><span class="ort-info">Termine, Hinweise und Wochenplan pflegen – ohne Code</span><span class="ort-go">Öffnen</span></a></li>
+    </ul>
+    <footer class="page-footer"><p>Vorschau, nicht öffentlich verlinkt. Die Live-Seite des Dorfkalenders Redderse liegt in einem eigenen Projekt und bleibt unverändert.</p></footer>
+  </main>
+</body>
+</html>

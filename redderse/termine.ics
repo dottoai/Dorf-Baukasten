@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dorf-Baukasten//Dorfkalender Redderse//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dorfkalender Redderse
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:t-01@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270207T143000
+DTEND;TZID=Europe/Berlin:20270207T173000
+SUMMARY:Büchertausch mit Kaffee\, Kuchen und Waffeln
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Gemütlicher Sonntagnachmittag im Dorfgemeinschaftshaus: Büch
+ er stöbern\, tauschen und bei Kaffee\, Kuchen und frischen Waffeln ins G
+ espräch kommen.\nBücher können gern mitgebracht werden\, ist aber kein
+  Muss – einfach auf einen Kaffee vorbeikommen.\nKontakt: Carina\, Nina 
+ & Tine\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.githu
+ b.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Büchertausch mit Kaffee\, Kuchen und Waffeln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-02@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270208T193000
+DTEND;TZID=Europe/Berlin:20270208T213000
+SUMMARY:Öffentliche Ortsratssitzung
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Öffentliche Sitzung des Ortsrates Redderse mit aktuellen Them
+ en aus der Ortschaft und Gelegenheit für Bürgerfragen.\nÖffentliche Si
+ tzung mit Einwohnerfragestunde für direkte Anliegen aus dem Dorf.\nKonta
+ kt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne Gewähr – aktueller 
+ Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-03@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270320T100000
+DTEND;TZID=Europe/Berlin:20270320T130000
+SUMMARY:Redderse räumt auf
+LOCATION:Vorplatz DGH Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Gemeinsame Dorfputz-Aktion für ein sauberes Redderse – offe
+ n für alle Einwohnerinnen und Einwohner.\nHandschuhe und Müllsäcke sin
+ d vor Ort\; im Anschluss gibt es eine kleine Stärkung. Ideal auch für F
+ amilien und Neubürger.\nKontakt: Götz & Ortsrat Redderse\n\nAngaben ohn
+ e Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/r
+ edderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Redderse räumt auf
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-04@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270412T190000
+DTEND;TZID=Europe/Berlin:20270412T210000
+SUMMARY:Stuhlkreis mit dem Ortsrat
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Offener Bürgerdialog mit dem Ortsrat im DGH zu Ideen\, Wünsc
+ hen und aktuellen Themen rund um Redderse.\nKeine steife Tagesordnung –
+  lockeres Gespräch auf Augenhöhe für alle Generationen.\nKontakt: Orts
+ bürgermeister Lutz Genzky\n\nAngaben ohne Gewähr – aktueller Stand: h
+ ttps://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Stuhlkreis mit dem Ortsrat
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-05@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270522T140000
+DTEND;TZID=Europe/Berlin:20270522T163000
+SUMMARY:Ortsbegehung Redderse
+LOCATION:Vorplatz DGH Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Rundgang durch Redderse zu Wegen\, Grünflächen und Anliegen 
+ direkt vor Ort. Alle Einwohnerinnen und Einwohner sind herzlich eingelade
+ n.\nGemeinsamer Rundgang durch das Dorf – auch Teilstrecken sind proble
+ mlos möglich.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne G
+ ewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redd
+ erse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Ortsbegehung Redderse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-06@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270703T110000
+DTEND;TZID=Europe/Berlin:20270703T180000
+SUMMARY:Dorffußball-Turnier
+LOCATION:Sportplatz Redderse\, 30989 Gehrden
+DESCRIPTION:Geselliger Fußball-Tag für Groß und Klein auf dem Sportplat
+ z in Redderse.\nZum Mitspielen oder Anfeuern – für Essen und kalte Get
+ ränke ist gesorgt.\nKontakt: Jehan Dietrich & Wolfgang Sturm\n\nAngaben 
+ ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukaste
+ n/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Dorffußball-Turnier
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-07@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270705T193000
+DTEND;TZID=Europe/Berlin:20270705T213000
+SUMMARY:Öffentliche Ortsratssitzung (Sommersitzung)
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Öffentliche Sommer-Sitzung des Ortsrates Redderse im Dorfgeme
+ inschaftshaus.\nÖffentliche Sitzung vor der Sommerpause inklusive Einwoh
+ nerfragestunde.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngaben ohne 
+ Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/red
+ derse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung (Sommersitzung)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-08@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270906T190000
+DTEND;TZID=Europe/Berlin:20270906T210000
+SUMMARY:Stuhlkreis mit dem Ortsrat
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Bürgerdialog am Abend im Dorfgemeinschaftshaus zu anstehenden
+  Themen und Projekten im Dorf.\nOffener Herbst-Austausch – einfach vorb
+ eikommen und mitreden.\nKontakt: Ortsbürgermeister Lutz Genzky\n\nAngabe
+ n ohne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukas
+ ten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Stuhlkreis mit dem Ortsrat
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-09@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20271129T193000
+DTEND;TZID=Europe/Berlin:20271129T213000
+SUMMARY:Öffentliche Ortsratssitzung (Jahresabschluss)
+LOCATION:Dorfgemeinschaftshaus Redderse\, Tivoli 1\, 30989 Gehrden
+DESCRIPTION:Öffentliche Jahresabschluss-Sitzung des Ortsrates Redderse im
+  Dorfgemeinschaftshaus.\nÖffentliche Jahresschluss-Sitzung mit Rückblic
+ k auf 2027 und Ausblick auf 2028.\nKontakt: Ortsbürgermeister Lutz Genzk
+ y\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github.io/
+ Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung (Jahresabschluss)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-tischtennis-di@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270202T190000
+DTEND;TZID=Europe/Berlin:20270202T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Tischtennis für Jung & Alt (SSG Redderse)
+LOCATION:DGH Redderse (Saal)
+DESCRIPTION:Schläger in die Hand und los geht’s! Beim offenen Tischtenn
+ is treffen sich alle Generationen – vom lockeren Feierabend-Match bis z
+ um spannenden Doppel. Auch Einsteiger ohne eigenen Schläger sind herzlic
+ h willkommen!\nZeit: Dienstags ab 19:00 Uhr\, Ende offen\nÄnderungen vor
+ behalten.\nKontakt: SSG Redderse – Kontakt folgt\n\nAngaben ohne Gewäh
+ r – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Tischtennis für Jung & Alt (SSG Redderse)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-kinderturnen-mi@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270203T150000
+DTEND;TZID=Europe/Berlin:20270203T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Kinderturnen – Bewegung & Spiel (SSG Redderse)
+LOCATION:DGH Redderse
+DESCRIPTION:Klettern\, hüpfen\, lachen und erste Freundschaften im Dorf k
+ nüpfen! Spielerisches Austoben in zwei altersgerechten Gruppen – ein w
+ underbarer Treffpunkt gerade auch für junge und neu zugezogene Familien.
+ \nZeit: Mittwochs 15:00 – 17:00 Uhr\n15:00–16:00 Uhr: 2 bis 4 Jahre 
+ • 16:00–17:00 Uhr: 4 bis 6 Jahre\nÄnderungen vorbehalten.\nKontakt: 
+ SSG Redderse – Kontakt folgt\n\nAngaben ohne Gewähr – aktueller Stan
+ d: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Kinderturnen – Bewegung & Spiel (SSG Redderse)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-gesang-do@redderse.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270204T190000
+DTEND;TZID=Europe/Berlin:20270204T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Chorprobe – Singen im Verein (Liederkranz Redderse)
+LOCATION:DGH Redderse (Ort wird bestätigt)
+DESCRIPTION:Singen macht den Kopf frei\, hebt die Stimmung und verbindet G
+ enerationen! Du brauchst keine Profistimme – nur Lust auf Musik und net
+ te Gesellschaft. Komm gerne ganz unverbindlich zu einer Probe dazu!\nZeit
+ : Jeden Donnerstag ab 19:00 Uhr\nÄnderungen vorbehalten.\nKontakt: Ernst
+ -August Hohmann / Liederkranz Redderse\n\nAngaben ohne Gewähr – aktuel
+ ler Stand: https://dottoai.github.io/Dorf-Baukasten/redderse/
+URL:https://dottoai.github.io/Dorf-Baukasten/redderse/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Chorprobe – Singen im Verein (Liederkranz Redder
+ se)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

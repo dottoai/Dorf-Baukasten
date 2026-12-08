@@ -1,0 +1,317 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dorf-Baukasten//Dorfkalender Musterdorf//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dorfkalender Musterdorf
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:m-01@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270110T110000
+DTEND;TZID=Europe/Berlin:20270110T133000
+SUMMARY:Neujahrsempfang
+LOCATION:Lindenplatz 3\, Musterdorf
+DESCRIPTION:Das Dorf startet gemeinsam ins neue Jahr – mit kurzen Grußw
+ orten und viel Zeit zum Klönen.\nMit Rückblick auf das vergangene Jahr 
+ und Sekt oder Saft.\nKontakt: Ortsrat Musterdorf\n\nAngaben ohne Gewähr 
+ – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Neujahrsempfang
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-02@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270222T193000
+DTEND;TZID=Europe/Berlin:20270222T213000
+SUMMARY:Öffentliche Ortsratssitzung
+LOCATION:Lindenplatz 3\, Musterdorf
+DESCRIPTION:Aktuelle Themen aus der Ortschaft. Alle Einwohnerinnen und Ein
+ wohner können zuhören und Fragen stellen.\nZu Beginn gibt es eine Einwo
+ hnerfragestunde.\nKontakt: Ortsbürgermeisterin\n\nAngaben ohne Gewähr 
+ – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-03@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270320T100000
+DTEND;TZID=Europe/Berlin:20270320T130000
+SUMMARY:Frühjahrsputz im Dorf
+LOCATION:Wiesenweg 7\, Musterdorf
+DESCRIPTION:Gemeinsam sammeln wir Müll an Wegen\, Gräben und am Spielpla
+ tz.\nHandschuhe und Säcke liegen bereit\, danach gibt es Erbsensuppe.\nK
+ ontakt: Ortsrat Musterdorf\n\nAngaben ohne Gewähr – aktueller Stand: h
+ ttps://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Frühjahrsputz im Dorf
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-04@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270327T190000
+DTEND;TZID=Europe/Berlin:20270327T230000
+STATUS:CANCELLED
+SUMMARY:ABGESAGT: Osterfeuer
+LOCATION:Am Mühlenberg\, Musterdorf
+DESCRIPTION:Wegen Trockenheit abgesagt – es gilt Waldbrandgefahr.\nDie F
+ euerwehr entzündet das Osterfeuer\, dazu gibt es Bratwurst und Getränke
+ .\nGrünschnitt kann am Vormittag angeliefert werden.\nKontakt: Freiwilli
+ ge Feuerwehr\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai
+ .github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+END:VEVENT
+BEGIN:VEVENT
+UID:m-05@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270430T180000
+DTEND;TZID=Europe/Berlin:20270430T220000
+SUMMARY:Maibaum aufstellen
+LOCATION:Lindenplatz\, Musterdorf
+DESCRIPTION:Mit Musik des Posaunenchors und Tanz in den Mai.\nKontakt: Spo
+ rtverein\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.git
+ hub.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Maibaum aufstellen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-06@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270517T100000
+DTEND;TZID=Europe/Berlin:20270517T170000
+SUMMARY:Deutscher Mühlentag
+LOCATION:Am Mühlenberg\, Musterdorf
+DESCRIPTION:Am Pfingstmontag öffnet die Mühle ihre Türen – mit Kaffee
+ \, Kuchen und frischem Brot aus dem Backhaus.\nFührungen zur vollen Stun
+ de\, Kinder mahlen ihr eigenes Mehl.\nKontakt: Mühlenverein\n\nAngaben o
+ hne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten
+ /musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Deutscher Mühlentag
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-07@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270821T140000
+DTEND;TZID=Europe/Berlin:20270821T230000
+SUMMARY:VERSCHOBEN: Dorffest
+LOCATION:Lindenplatz\, Musterdorf
+DESCRIPTION:Neuer Termin: Samstag\, 21. August (statt 14. August).\nSpiele
+  für Kinder\, Kaffeetafel\, Feuerwehr zum Anfassen und abends Livemusik.
+ \nHelferinnen und Helfer bitte beim Sportverein melden.\nKontakt: Alle Ve
+ reine\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github
+ .io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Dorffest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-08@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270911T140000
+DTEND;TZID=Europe/Berlin:20270911T163000
+SUMMARY:Ortsbegehung
+LOCATION:Lindenplatz 3\, Musterdorf
+DESCRIPTION:Rundgang zu Wegen\, Grünflächen und Anliegen direkt vor Ort.
+ \nTeilstrecken sind möglich.\nKontakt: Ortsbürgermeisterin\n\nAngaben o
+ hne Gewähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten
+ /musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Ortsbegehung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-09@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20271111T173000
+DTEND;TZID=Europe/Berlin:20271111T190000
+SUMMARY:Laternenumzug
+LOCATION:Kirchstraße 1\, Musterdorf
+DESCRIPTION:Zum Martinstag ziehen wir mit Laternen durchs Dorf\, am Ende g
+ ibt es Kinderpunsch.\nDie Feuerwehr sichert den Weg.\nKontakt: Kirchengem
+ einde\n\nAngaben ohne Gewähr – aktueller Stand: https://dottoai.github
+ .io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Laternenumzug
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-10@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20271129T193000
+DTEND;TZID=Europe/Berlin:20271129T213000
+SUMMARY:Öffentliche Ortsratssitzung
+LOCATION:Lindenplatz 3\, Musterdorf
+DESCRIPTION:Jahresabschluss-Sitzung mit Rückblick und Ausblick.\nMit Einw
+ ohnerfragestunde.\nKontakt: Ortsbürgermeisterin\n\nAngaben ohne Gewähr 
+ – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Öffentliche Ortsratssitzung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m-11@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20271204T150000
+DTEND;TZID=Europe/Berlin:20271204T200000
+SUMMARY:Adventsmarkt an der Mühle
+LOCATION:Am Mühlenberg\, Musterdorf
+DESCRIPTION:Selbstgemachtes\, Glühwein und Turmblasen zum Abschluss.\nKon
+ takt: Mühlenverein\n\nAngaben ohne Gewähr – aktueller Stand: https://
+ dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Adventsmarkt an der Mühle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-spiele@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270201T150000
+DTEND;TZID=Europe/Berlin:20270201T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Spielenachmittag (Seniorenkreis)
+LOCATION:Dorfgemeinschaftshaus
+DESCRIPTION:Karten\, Brettspiele und Kaffee – für alle\, die gern in Ge
+ sellschaft sind.\nZeit: Montags 15:00–17:00 Uhr\nÄnderungen vorbehalte
+ n.\nKontakt: Seniorenkreis Musterdorf\n\nAngaben ohne Gewähr – aktuell
+ er Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Spielenachmittag (Seniorenkreis)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-lauf@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270202T180000
+DTEND;TZID=Europe/Berlin:20270202T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Lauftreff (Sportverein)
+LOCATION:Treffpunkt Lindenplatz
+DESCRIPTION:Gemütliche Runde über Feldwege\, Tempo nach Gruppe. Auch Wal
+ kerinnen und Walker sind willkommen.\nZeit: Dienstags ab 18:00 Uhr\nÄnde
+ rungen vorbehalten.\nKontakt: Sportverein Musterdorf\n\nAngaben ohne Gew
+ ähr – aktueller Stand: https://dottoai.github.io/Dorf-Baukasten/muster
+ dorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Lauftreff (Sportverein)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-turnen@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270203T160000
+DTEND;TZID=Europe/Berlin:20270203T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Kinderturnen (Sportverein)
+LOCATION:Dorfgemeinschaftshaus
+DESCRIPTION:Klettern\, Springen\, Toben – für Kinder von 3 bis 6 Jahren
+ .\nZeit: Mittwochs 16:00–17:00 Uhr\n3 bis 6 Jahre\nÄnderungen vorbehal
+ ten.\nKontakt: Sportverein Musterdorf\n\nAngaben ohne Gewähr – aktuell
+ er Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Kinderturnen (Sportverein)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-feuerwehr@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270203T193000
+DTEND;TZID=Europe/Berlin:20270203T213000
+RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=WE
+SUMMARY:Dienstabend (Freiwillige Feuerwehr)
+LOCATION:Feuerwehrhaus
+DESCRIPTION:Übung\, Technik und Kameradschaft. Wer einsteigen möchte\, s
+ chaut einfach vorbei.\nZeit: Jeden 2. Mittwoch ab 19:30 Uhr\nÄnderungen 
+ vorbehalten.\nKontakt: Ortsbrandmeister\n\nAngaben ohne Gewähr – aktue
+ ller Stand: https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Dienstabend (Freiwillige Feuerwehr)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:w-chor@musterdorf.dorfkalender
+DTSTAMP:20261208T135220Z
+DTSTART;TZID=Europe/Berlin:20270204T190000
+DTEND;TZID=Europe/Berlin:20270204T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Chorprobe (Posaunen- und Gemischter Chor)
+LOCATION:Kirche
+DESCRIPTION:Singen und Blasen für alle Stimmen. Notenkenntnisse sind kein
+  Muss.\nZeit: Donnerstags ab 19:00 Uhr\nÄnderungen vorbehalten.\nKontakt
+ : Kirchengemeinde\n\nAngaben ohne Gewähr – aktueller Stand: https://do
+ ttoai.github.io/Dorf-Baukasten/musterdorf/
+URL:https://dottoai.github.io/Dorf-Baukasten/musterdorf/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Chorprobe (Posaunen- und Gemischter Chor)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

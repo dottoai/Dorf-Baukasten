@@ -1,0 +1,639 @@
+{
+  "demo": false,
+  "ort": {
+    "name": "Redderse",
+    "bezeichnung": "Ortschaft",
+    "gemeinde": "Stadt Gehrden",
+    "jahr": 2027
+  },
+  "design": {
+    "palette": "kuestenblau",
+    "landschaft": "hoehenzuege",
+    "wappen": {
+      "typ": "bild",
+      "src": "wappen.svg",
+      "alt": "Wappen von Redderse (vereinfachte Darstellung)"
+    }
+  },
+  "texte": {
+    "untertitel": "Vereinsangebote, öffentliche Veranstaltungen und Sitzungen in Redderse auf einen Blick – zum Mitmachen, Vormerken und Mitgestalten.",
+    "herausgeber": "Ortsrat und Vereine",
+    "panoramaWest": "Abendlicht am Deister",
+    "panoramaOst": "Morgensonne am Gehrdener Berg",
+    "panoramaBeschreibung": "Silhouette von Redderse mit Deister im Westen, Gehrdener Berg mit Burgbergturm im Osten sowie Kapelle, Feuerwehrgerätehaus, Dorfgemeinschaftshaus und Grotte",
+    "wochenplanHinweis": "Einige Uhrzeiten und Ansprechpersonen werden noch mit den Vereinen (u. a. DRK und Kapellengemeinde) abgestimmt und hier ergänzt."
+  },
+  "kontakt": {
+    "email": "ortsrat.redderse@gehrden.de"
+  },
+  "links": {
+    "seite": "",
+    "termineFeed": "https://script.google.com/macros/s/AKfycbx8k6yufQXfjo-xVLKqFx1W_LI_jButuufewf8Xc45lhW1vgaZeDnltoqSkCPAoH_nF/exec",
+    "kalenderAbo": "auto",
+    "whatsapp": "",
+    "formular": "https://formsubmit.co/ajax/dotto7455@gmail.com"
+  },
+  "aktuelles": [],
+  "rechtliches": {
+    "geprueft": false,
+    "stand": "2026-12-07",
+    "verantwortlich": {
+      "name": "",
+      "vertreten": "",
+      "anschrift": "",
+      "email": "",
+      "telefon": ""
+    },
+    "hosting": {
+      "name": "GitHub Pages",
+      "anbieter": "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA"
+    },
+    "formularDienst": {
+      "name": "FormSubmit",
+      "anbieter": "formsubmit.co",
+      "land": "USA"
+    },
+    "loeschfrist": "12 Monaten",
+    "aufsicht": {
+      "name": "Der Landesbeauftragte für den Datenschutz Niedersachsen",
+      "anschrift": "Prinzenstraße 5, 30159 Hannover"
+    },
+    "barrierefreiheit": {
+      "rechtsgrundlage": "dem Niedersächsischen Behindertengleichstellungsgesetz (NBGG)",
+      "stand_vereinbarkeit": "teilweise",
+      "erstellt": "2026-12-07",
+      "schlichtung": {
+        "name": "Schlichtungsstelle nach § 9d NBGG bei der Landesbeauftragten für Menschen mit Behinderungen in Niedersachsen",
+        "telefon": "0511 120-4010",
+        "email": "schlichtungsstelle@ms.niedersachsen.de"
+      }
+    }
+  },
+  "service": [
+    {
+      "gruppe": "Stadt Gehrden",
+      "label": "Rathaus, Kirchstraße 1, 30989 Gehrden",
+      "wert": "05108 6404-0",
+      "link": "https://www.gehrden.de",
+      "linkText": "gehrden.de"
+    },
+    {
+      "gruppe": "Stadt Gehrden",
+      "label": "Abfuhrtermine (aha)",
+      "hinweis": "Restmüll, Bio, Papier und Gelbe Tonne",
+      "link": "https://www.aha-region.de/abholtermine/abfuhrkalender",
+      "linkText": "Abfuhrkalender öffnen"
+    },
+    {
+      "gruppe": "Im Ort",
+      "label": "Ortsrat Redderse",
+      "wert": "ortsrat.redderse@gehrden.de"
+    }
+  ],
+  "wahrzeichen": [
+    {
+      "id": "kapelle",
+      "typ": "kapelle",
+      "x": 106,
+      "pill": "Kapelle Redderse",
+      "titel": "Kapelle Redderse",
+      "text": "Die denkmalgeschützte Fachwerk-Kapelle mit ihrem markanten Dachreiter wurde 1737–1738 errichtet und ist das älteste erhaltene Gemeinschaftsbauwerk im Ortskern von Redderse. Sie bildet einen stimmungsvollen Rahmen für Gottesdienste, Andachten und besondere Anlässe.",
+      "meta": "Standort: Obernfeldstraße 11, 30989 Gehrden-Redderse"
+    },
+    {
+      "id": "feuerwehr",
+      "typ": "feuerwehr",
+      "x": 299,
+      "pill": "Feuerwehrgerätehaus",
+      "titel": "Feuerwehrgerätehaus Redderse",
+      "text": "Zuhause der Freiwilligen Feuerwehr und der Jugendfeuerwehr Redderse. Neben Brandschutz und schneller Hilfeleistung ist das Gerätehaus ein lebendiger Treffpunkt für Übungsabende, Kameradschaft und Dorfgemeinschaft.",
+      "meta": "Standort: Wiesenstraße, 30989 Gehrden-Redderse"
+    },
+    {
+      "id": "dgh",
+      "typ": "dgh",
+      "x": 513,
+      "pill": "Dorfgemeinschaftshaus (DGH)",
+      "titel": "Dorfgemeinschaftshaus (DGH Redderse)",
+      "text": "Das gesellschaftliche Herz von Redderse: Hier treffen sich Kinderturnen, Yoga, Tischtennis, Chor und Ortsrat – und hier finden offene Dorfveranstaltungen wie der Büchertausch mit Kaffee, Kuchen und Waffeln statt.",
+      "meta": "Standort: Tivoli 1, 30989 Gehrden-Redderse"
+    },
+    {
+      "id": "grotte",
+      "typ": "grotte",
+      "x": 744,
+      "pill": "Grotte & Deisterblick",
+      "titel": "Grotte, Deister & Gehrdener Berg",
+      "text": "Im Ortskern liegt die historische Bruchstein-Grotte. Blickt man aus Redderse nach Westen, erstreckt sich der markante Höhenzug des Deisters im Abendlicht – im Osten erhebt sich der bewaldete Gehrdener Berg mit dem Burgbergturm in der Morgensonne.",
+      "meta": "Ortskern Redderse • Calenberger Land"
+    }
+  ],
+  "termine": [
+    {
+      "id": "t-01",
+      "titel": "Büchertausch mit Kaffee, Kuchen und Waffeln",
+      "start": "2027-02-07T14:30:00",
+      "ende": "2027-02-07T17:30:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "dorf",
+      "kategorieLabel": "Gemeinschaft & Kultur",
+      "offen": true,
+      "kontakt": "Carina, Nina & Tine",
+      "hinweis": "Bücher können gern mitgebracht werden, ist aber kein Muss – einfach auf einen Kaffee vorbeikommen.",
+      "beschreibung": "Gemütlicher Sonntagnachmittag im Dorfgemeinschaftshaus: Bücher stöbern, tauschen und bei Kaffee, Kuchen und frischen Waffeln ins Gespräch kommen."
+    },
+    {
+      "id": "t-02",
+      "titel": "Öffentliche Ortsratssitzung",
+      "start": "2027-02-08T19:30:00",
+      "ende": "2027-02-08T21:30:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsratssitzung",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Öffentliche Sitzung mit Einwohnerfragestunde für direkte Anliegen aus dem Dorf.",
+      "beschreibung": "Öffentliche Sitzung des Ortsrates Redderse mit aktuellen Themen aus der Ortschaft und Gelegenheit für Bürgerfragen."
+    },
+    {
+      "id": "t-03",
+      "titel": "Redderse räumt auf",
+      "start": "2027-03-20T10:00:00",
+      "ende": "2027-03-20T13:00:00",
+      "ganztaegig": false,
+      "ort": "Treffpunkt am DGH Redderse",
+      "adresse": "Vorplatz DGH Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "dorf",
+      "kategorieLabel": "Dorfpflege & Umwelt",
+      "offen": true,
+      "kontakt": "Götz & Ortsrat Redderse",
+      "hinweis": "Handschuhe und Müllsäcke sind vor Ort; im Anschluss gibt es eine kleine Stärkung. Ideal auch für Familien und Neubürger.",
+      "beschreibung": "Gemeinsame Dorfputz-Aktion für ein sauberes Redderse – offen für alle Einwohnerinnen und Einwohner."
+    },
+    {
+      "id": "t-04",
+      "titel": "Stuhlkreis mit dem Ortsrat",
+      "start": "2027-04-12T19:00:00",
+      "ende": "2027-04-12T21:00:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Bürgerdialog",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Keine steife Tagesordnung – lockeres Gespräch auf Augenhöhe für alle Generationen.",
+      "beschreibung": "Offener Bürgerdialog mit dem Ortsrat im DGH zu Ideen, Wünschen und aktuellen Themen rund um Redderse."
+    },
+    {
+      "id": "t-05",
+      "titel": "Ortsbegehung Redderse",
+      "start": "2027-05-22T14:00:00",
+      "ende": "2027-05-22T16:30:00",
+      "ganztaegig": false,
+      "ort": "Treffpunkt am DGH Redderse",
+      "adresse": "Vorplatz DGH Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsbegehung",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Gemeinsamer Rundgang durch das Dorf – auch Teilstrecken sind problemlos möglich.",
+      "beschreibung": "Rundgang durch Redderse zu Wegen, Grünflächen und Anliegen direkt vor Ort. Alle Einwohnerinnen und Einwohner sind herzlich eingeladen."
+    },
+    {
+      "id": "t-06",
+      "titel": "Dorffußball-Turnier",
+      "start": "2027-07-03T11:00:00",
+      "ende": "2027-07-03T18:00:00",
+      "ganztaegig": false,
+      "ort": "Bolzplatz / Sportplatz Redderse",
+      "adresse": "Sportplatz Redderse, 30989 Gehrden",
+      "kategorie": "dorf",
+      "kategorieLabel": "Sport & Jugend",
+      "offen": true,
+      "kontakt": "Jehan Dietrich & Wolfgang Sturm",
+      "hinweis": "Zum Mitspielen oder Anfeuern – für Essen und kalte Getränke ist gesorgt.",
+      "beschreibung": "Geselliger Fußball-Tag für Groß und Klein auf dem Sportplatz in Redderse."
+    },
+    {
+      "id": "t-07",
+      "titel": "Öffentliche Ortsratssitzung (Sommersitzung)",
+      "start": "2027-07-05T19:30:00",
+      "ende": "2027-07-05T21:30:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsratssitzung",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Öffentliche Sitzung vor der Sommerpause inklusive Einwohnerfragestunde.",
+      "beschreibung": "Öffentliche Sommer-Sitzung des Ortsrates Redderse im Dorfgemeinschaftshaus."
+    },
+    {
+      "id": "t-08",
+      "titel": "Stuhlkreis mit dem Ortsrat",
+      "start": "2027-09-06T19:00:00",
+      "ende": "2027-09-06T21:00:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Bürgerdialog",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Offener Herbst-Austausch – einfach vorbeikommen und mitreden.",
+      "beschreibung": "Bürgerdialog am Abend im Dorfgemeinschaftshaus zu anstehenden Themen und Projekten im Dorf."
+    },
+    {
+      "id": "t-09",
+      "titel": "Öffentliche Ortsratssitzung (Jahresabschluss)",
+      "start": "2027-11-29T19:30:00",
+      "ende": "2027-11-29T21:30:00",
+      "ganztaegig": false,
+      "ort": "DGH Redderse",
+      "adresse": "Dorfgemeinschaftshaus Redderse, Tivoli 1, 30989 Gehrden",
+      "kategorie": "ortsrat",
+      "kategorieLabel": "Ortsratssitzung",
+      "offen": true,
+      "kontakt": "Ortsbürgermeister Lutz Genzky",
+      "hinweis": "Öffentliche Jahresschluss-Sitzung mit Rückblick auf 2027 und Ausblick auf 2028.",
+      "beschreibung": "Öffentliche Jahresabschluss-Sitzung des Ortsrates Redderse im Dorfgemeinschaftshaus."
+    }
+  ],
+  "wochenplanFilter": [
+    {
+      "id": "sport",
+      "label": "Sport, Yoga & Tanzen"
+    },
+    {
+      "id": "kids",
+      "label": "Kinder & Jugend"
+    },
+    {
+      "id": "feuerwehr",
+      "label": "Feuerwehr"
+    },
+    {
+      "id": "musik",
+      "label": "Singen & Gemeinschaft"
+    }
+  ],
+  "wochenplan": [
+    {
+      "id": "w-yoga-mo",
+      "tage": [
+        1
+      ],
+      "zeit": "",
+      "zeitLang": "Montags (Uhrzeit folgt)",
+      "titel": "Yoga – Entspannt in die Woche",
+      "verein": "SSG Redderse",
+      "ort": "DGH Redderse",
+      "tags": [
+        "sport"
+      ],
+      "text": "Kopf ausschalten, tief durchatmen und den Körper stärken: Ob absoluter Neuling oder erfahren – hier zählt allein das Wohlfühlen in entspannter Dorfatmosphäre. Komm einfach mal zum Schnuppern vorbei!",
+      "kontakt": "SSG Redderse – Kontakt folgt",
+      "rrule": "FREQ=WEEKLY;BYDAY=MO"
+    },
+    {
+      "id": "w-tischtennis-di",
+      "tage": [
+        2
+      ],
+      "zeit": "Ab 19:00 Uhr, Ende offen",
+      "zeitLang": "Dienstags ab 19:00 Uhr, Ende offen",
+      "titel": "Tischtennis für Jung & Alt",
+      "verein": "SSG Redderse",
+      "ort": "DGH Redderse (Saal)",
+      "tags": [
+        "sport",
+        "kids"
+      ],
+      "text": "Schläger in die Hand und los geht’s! Beim offenen Tischtennis treffen sich alle Generationen – vom lockeren Feierabend-Match bis zum spannenden Doppel. Auch Einsteiger ohne eigenen Schläger sind herzlich willkommen!",
+      "kontakt": "SSG Redderse – Kontakt folgt",
+      "rrule": "FREQ=WEEKLY;BYDAY=TU",
+      "serienStart": "2027-02-02T19:00:00",
+      "serienEnde": "2027-02-02T22:00:00"
+    },
+    {
+      "id": "w-kinderturnen-mi",
+      "tage": [
+        3
+      ],
+      "zeit": "15:00 – 17:00 Uhr (2–6 Jahre)",
+      "zeitLang": "Mittwochs 15:00 – 17:00 Uhr",
+      "titel": "Kinderturnen – Bewegung & Spiel",
+      "verein": "SSG Redderse",
+      "ort": "DGH Redderse",
+      "tags": [
+        "sport",
+        "kids"
+      ],
+      "text": "Klettern, hüpfen, lachen und erste Freundschaften im Dorf knüpfen! Spielerisches Austoben in zwei altersgerechten Gruppen – ein wunderbarer Treffpunkt gerade auch für junge und neu zugezogene Familien.",
+      "gruppen": "15:00–16:00 Uhr: 2 bis 4 Jahre • 16:00–17:00 Uhr: 4 bis 6 Jahre",
+      "kontakt": "SSG Redderse – Kontakt folgt",
+      "rrule": "FREQ=WEEKLY;BYDAY=WE",
+      "serienStart": "2027-02-03T15:00:00",
+      "serienEnde": "2027-02-03T17:00:00"
+    },
+    {
+      "id": "w-jugendfw-mi",
+      "tage": [
+        3
+      ],
+      "tagLabel": "Mittwoch (14-tägig)",
+      "zeit": "",
+      "zeitLang": "Jeden 2. Mittwoch (Uhrzeit folgt)",
+      "titel": "Jugendfeuerwehr – Teamgeist & Technik",
+      "verein": "Freiwillige Feuerwehr Redderse",
+      "ort": "Feuerwehrgerätehaus Redderse",
+      "tags": [
+        "feuerwehr",
+        "kids"
+      ],
+      "text": "Abenteuer statt Langeweile! Bei der Jugendfeuerwehr erlebst du echte Feuerwehrtechnik hautnah, wächst in einem starken Team zusammen und hast jede Menge Spaß bei Übungen, Spielen und gemeinsamen Aktionen.",
+      "kontakt": "Freiwillige Feuerwehr Redderse – Jugendwart folgt",
+      "rrule": "FREQ=WEEKLY;INTERVAL=2;BYDAY=WE"
+    },
+    {
+      "id": "w-fw-mi",
+      "tage": [
+        3
+      ],
+      "zeit": "",
+      "zeitLang": "Mittwochabend (Uhrzeit folgt)",
+      "titel": "Feuerwehr-Treffen & Dienstabend",
+      "verein": "Freiwillige Feuerwehr Redderse",
+      "ort": "Feuerwehrgerätehaus Redderse",
+      "tags": [
+        "feuerwehr"
+      ],
+      "text": "Gemeinsam anpacken für ein sicheres Redderse: Bei unseren Dienst- und Übungsabenden verbinden sich spannende Technik, verlässliche Kameradschaft und gelebte Dorfgemeinschaft. Auch Quereinsteiger sind herzlich eingeladen!",
+      "kontakt": "Rüdiger Korsmeyer / Freiwillige Feuerwehr Redderse",
+      "rrule": "FREQ=WEEKLY;BYDAY=WE"
+    },
+    {
+      "id": "w-tanzen-do",
+      "tage": [
+        4
+      ],
+      "zeit": "",
+      "zeitLang": "Donnerstags (Uhrzeit folgt)",
+      "titel": "Tanzen & Bewegung / Yoga",
+      "verein": "SSG Redderse",
+      "ort": "DGH Redderse",
+      "tags": [
+        "sport"
+      ],
+      "text": "Mit Musik, Rhythmus und guter Laune den Alltag abschütteln! Egal ob du einfach Freude an Bewegung hast oder nette Gesichter aus der Nachbarschaft kennenlernen willst – hier zählt die gemeinsame Freude ganz ohne Leistungsdruck.",
+      "kontakt": "SSG Redderse – Kontakt folgt",
+      "rrule": "FREQ=WEEKLY;BYDAY=TH"
+    },
+    {
+      "id": "w-gesang-do",
+      "tage": [
+        4
+      ],
+      "zeit": "Jeden Donnerstag ab 19:00 Uhr",
+      "zeitLang": "Jeden Donnerstag ab 19:00 Uhr",
+      "titel": "Chorprobe – Singen im Verein",
+      "verein": "Liederkranz Redderse",
+      "ort": "DGH Redderse (Ort wird bestätigt)",
+      "tags": [
+        "musik"
+      ],
+      "text": "Singen macht den Kopf frei, hebt die Stimmung und verbindet Generationen! Du brauchst keine Profistimme – nur Lust auf Musik und nette Gesellschaft. Komm gerne ganz unverbindlich zu einer Probe dazu!",
+      "kontakt": "Ernst-August Hohmann / Liederkranz Redderse",
+      "rrule": "FREQ=WEEKLY;BYDAY=TH",
+      "serienStart": "2027-02-04T19:00:00",
+      "serienEnde": "2027-02-04T20:30:00"
+    },
+    {
+      "id": "w-drk-offen",
+      "tage": [],
+      "offen": true,
+      "zeit": "",
+      "zeitLang": "Termine folgen (Abstimmung mit dem DRK)",
+      "titel": "DRK-Ortsverein Redderse",
+      "verein": "DRK-Ortsverein Redderse",
+      "ort": "Redderse / DGH",
+      "tags": [
+        "musik"
+      ],
+      "text": "Füreinander da sein im Dorf – ob Blutspende, gesellige Treffen oder helfende Hände bei Festen. Sobald die genauen Termine abgestimmt sind, findest du sie direkt hier zum Mitmachen.",
+      "kontakt": "Gesa Rosentreter (1. Vorsitzende)"
+    },
+    {
+      "id": "w-kapelle-offen",
+      "tage": [],
+      "offen": true,
+      "zeit": "",
+      "zeitLang": "Termine folgen (Abstimmung mit der Kapellengemeinde)",
+      "titel": "Kapellengemeinde Redderse",
+      "verein": "Kapellengemeinde Redderse",
+      "ort": "Kapelle Redderse",
+      "tags": [
+        "musik"
+      ],
+      "text": "Ein besonderer Ort der Ruhe und Gemeinschaft mitten in Redderse: Alle regelmäßigen Gottesdienste, Andachten und besonderen Termine ergänzen wir hier direkt nach Rückmeldung der Kapellengemeinde.",
+      "kontakt": "Kontakt der Kapellengemeinde folgt"
+    }
+  ],
+  "vereine": [
+    {
+      "id": "neubuerger",
+      "titel": "Neu in Redderse",
+      "kurz": "Direkter Draht zum Ortsrat & offener Einstieg ins Dorfleben.",
+      "rubrik": "Herzlich willkommen",
+      "absaetze": [
+        "Herzlich willkommen in Redderse (Stadt Gehrden)! Alle mit „Offen für alle“ gekennzeichneten Termine sowie die regelmäßigen Vereinsangebote stehen ausdrücklich allen Einwohnerinnen und Einwohnern offen – auch ganz ohne Vereinsmitgliedschaft.",
+        "Aktuell gibt es noch keine eigene Dorf-Webseite; diese gemeinsame Terminseite bündelt alle wichtigen Termine, Angebote und Ansprechstellen für Jung und Alt an einem Ort."
+      ],
+      "fakten": [
+        {
+          "label": "Ortsbürgermeister",
+          "wert": "Lutz Genzky"
+        },
+        {
+          "label": "Stellv. Ortsbürgermeister",
+          "wert": "Wolfgang Sturm"
+        },
+        {
+          "label": "Kontakt Ortsrat",
+          "wert": "ortsrat.redderse@gehrden.de"
+        }
+      ],
+      "wochenplanFilter": "all",
+      "wochenplanLabel": "Alle Wochenangebote ansehen",
+      "ideeButton": true
+    },
+    {
+      "id": "feuerwehr",
+      "titel": "Freiwillige Feuerwehr Redderse",
+      "kurz": "Aktive Wehr, Jugendfeuerwehr & Dienstabende am Gerätehaus.",
+      "rubrik": "Sicherheit & Kameradschaft",
+      "absaetze": [
+        "Die Freiwillige Feuerwehr Redderse sorgt verlässlich für Brandschutz und Hilfeleistung im Ortsteil und prägt das Gemeinschaftsleben durch Übungsabende, Jugendarbeit und dörfliche Feste.",
+        "Neue Gesichter – ob in der Jugendfeuerwehr oder als Quereinsteiger in der aktiven Einsatzabteilung – sind jederzeit herzlich willkommen, unverbindlich vorbeizuschauen."
+      ],
+      "fakten": [
+        {
+          "label": "Ortsbrandmeister",
+          "wert": "Rüdiger Korsmeyer"
+        },
+        {
+          "label": "Regelmäßige Termine",
+          "wert": "Dienstabend mittwochs & Jugendfeuerwehr jeden 2. Mittwoch (Uhrzeiten folgen)"
+        },
+        {
+          "label": "Standort",
+          "wert": "Feuerwehrgerätehaus Redderse, Wiesenstraße"
+        }
+      ],
+      "wochenplanFilter": "feuerwehr",
+      "wochenplanLabel": "Feuerwehr-Termine im Wochenplan zeigen",
+      "ideeButton": false
+    },
+    {
+      "id": "sport",
+      "titel": "Sport & SSG Redderse",
+      "kurz": "Kinderturnen, Yoga, Tischtennis & Tanzen direkt im Dorf.",
+      "rubrik": "Bewegung für alle Generationen",
+      "absaetze": [
+        "Bei der SSG Redderse stehen Spaß an Bewegung, Gesundheit und ein unkompliziertes Miteinander im Vordergrund – vom Kinderturnen ab 2 Jahren über entspanntes Yoga und Tanzen bis zum offenen Tischtennis-Abend im DGH-Saal.",
+        "Du möchtest einfach mal hineinschnuppern? Komm gern zu einer der wöchentlichen Runden dazu – die konkreten Sparten-Kontakte werden nach finaler Vereinsabstimmung direkt ergänzt."
+      ],
+      "fakten": [
+        {
+          "label": "1. Vorsitzende",
+          "wert": "Valeska Peinemann"
+        },
+        {
+          "label": "2. Vorsitzender",
+          "wert": "Jehan Dietrich"
+        },
+        {
+          "label": "Telefon & Sparten-Kontakte",
+          "wert": "Folgt"
+        }
+      ],
+      "wochenplanFilter": "sport",
+      "wochenplanLabel": "Sport-, Yoga- & Tanzangebote zeigen",
+      "ideeButton": false
+    },
+    {
+      "id": "drk",
+      "titel": "DRK-Ortsverein Redderse",
+      "kurz": "Gemeinschaft, Hilfsbereitschaft & Aktionen im Ort.",
+      "rubrik": "Soziales Engagement",
+      "absaetze": [
+        "Der DRK-Ortsverein Redderse stärkt das soziale Miteinander im Dorf, organisiert gemeinnützige Aktionen und unterstützt örtliche Veranstaltungen mit tatkräftiger Hilfe.",
+        "Die genauen Termine und Treffzeiten werden aktuell gemeinsam abgestimmt und anschließend direkt im Wochenplan sowie im Jahreskalender eingetragen."
+      ],
+      "fakten": [
+        {
+          "label": "1. Vorsitzende",
+          "wert": "Gesa Rosentreter"
+        },
+        {
+          "label": "Treffen & Termine",
+          "wert": "Termine folgen"
+        },
+        {
+          "label": "Mitmachen",
+          "wert": "Interessierte & Helfende jederzeit willkommen"
+        }
+      ],
+      "wochenplanFilter": "musik",
+      "wochenplanLabel": "Im Wochenplan ansehen",
+      "ideeButton": false
+    },
+    {
+      "id": "liederkranz",
+      "titel": "Liederkranz Redderse",
+      "kurz": "Gemeinsames Singen jeden Donnerstag ab 19:00 Uhr.",
+      "rubrik": "Musik & Geselligkeit",
+      "absaetze": [
+        "Der Gesangsverein Liederkranz Redderse pflegt Chorgesang und Geselligkeit und bereichert dörfliche Feste sowie Gedenktage musikalisch.",
+        "Lust aufs Mitsingen? Du brauchst keine Profistimme – schau einfach ganz unverbindlich donnerstags ab 19:00 Uhr bei einer Probe vorbei."
+      ],
+      "fakten": [
+        {
+          "label": "1. Vorsitzender",
+          "wert": "Ernst-August Hohmann"
+        },
+        {
+          "label": "Chorprobe",
+          "wert": "Jeden Donnerstag ab 19:00 Uhr"
+        },
+        {
+          "label": "Ort",
+          "wert": "DGH Redderse"
+        }
+      ],
+      "wochenplanFilter": "musik",
+      "wochenplanLabel": "Chorprobe im Wochenplan zeigen",
+      "ideeButton": false
+    },
+    {
+      "id": "kapelle",
+      "titel": "Kapellengemeinde & DGH",
+      "kurz": "Fachwerk-Kapelle von 1737 & Dorfgemeinschaftshaus.",
+      "rubrik": "Historischer Mittelpunkt & Treffpunkt",
+      "absaetze": [
+        "Die denkmalgeschützte Fachwerk-Kapelle Redderse (1737–1738 erbaut) ist das älteste erhaltene Gemeinschaftsbauwerk im Ortskern und bietet einen besonderen Rahmen für Gottesdienste, Andachten und Begegnungen.",
+        "Das Dorfgemeinschaftshaus (DGH) am Tivoli 1 ist der zentrale Treffpunkt für Vereine, Gruppen und offene Dorfveranstaltungen."
+      ],
+      "fakten": [
+        {
+          "label": "Kontakt Kapellengemeinde",
+          "wert": "Direkte E-Mail-Adresse der Kapellengemeinde folgt nach Rücksprache"
+        },
+        {
+          "label": "Gottesdienste & Termine",
+          "wert": "Werden nach Abstimmung mit der Kapellengemeinde ergänzt"
+        },
+        {
+          "label": "DGH-Belegung",
+          "wert": "Abstimmung erfolgt über den Ortsrat & DGH-Plan"
+        }
+      ],
+      "wochenplanFilter": "musik",
+      "wochenplanLabel": "Im Wochenplan ansehen",
+      "ideeButton": false
+    },
+    {
+      "id": "ortsrat",
+      "titel": "Ortsrat Redderse",
+      "kurz": "Öffentliche Sitzungen, Stuhlkreise & offenes Ohr fürs Dorf.",
+      "rubrik": "Kommunalpolitik vor Ort",
+      "absaetze": [
+        "Der Ortsrat Redderse vertritt die Anliegen unserer Ortschaft gegenüber der Stadt Gehrden und unterstützt Vereine, Nachbarschaften sowie gemeinschaftliche Projekte.",
+        "Ob bei öffentlichen Ortsratssitzungen, im lockeren Stuhlkreis, bei der Ortsbegehung oder über unseren Ideen- & Anregungen-Briefkasten – bring dich gerne ein!"
+      ],
+      "fakten": [
+        {
+          "label": "Ortsbürgermeister",
+          "wert": "Lutz Genzky"
+        },
+        {
+          "label": "Stellv. Ortsbürgermeister",
+          "wert": "Wolfgang Sturm"
+        },
+        {
+          "label": "E-Mail",
+          "wert": "ortsrat.redderse@gehrden.de"
+        }
+      ],
+      "wochenplanFilter": "all",
+      "wochenplanLabel": "Zu den Wochenangeboten",
+      "ideeButton": true
+    }
+  ]
+}

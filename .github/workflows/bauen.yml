@@ -1,0 +1,45 @@
+# Erzeugt Ortsseiten, App-Manifest und Kalender-Abo (termine.ics) automatisch.
+# Läuft bei jeder Änderung an den Ortsdaten, einmal täglich (für Live-Termine aus Google)
+# und auf Knopfdruck (Actions → „Dorfkalender bauen“ → Run workflow).
+name: Dorfkalender bauen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/ort.json"
+      - "baukasten/**"
+      - "baukasten.json"
+      - "werkzeuge/**"
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bauen
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Seiten und Kalender erzeugen
+        run: node werkzeuge/bauen.js --live
+      - name: Änderungen speichern
+        run: |
+          git config user.name "Dorfkalender-Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- '*/index.html' '*/manifest.webmanifest' '*/termine.ics'
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Kalender und Seiten aktualisiert"
+            git push
+          fi
